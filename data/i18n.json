@@ -417,8 +417,8 @@
       "en": "Your records stay in this browser"
     },
     "imageRights": {
-      "zh": "本站代码采用 MIT 许可证。站内现有的 8 张案例图片明确排除在 MIT 许可证之外，版权归各自原权利人所有，再分发授权仍在确认中。如发现版权问题，请在仓库公开后通过 GitHub Issues 联系维护者，以便其核实并在适当情况下移除相关内容。",
-      "en": "The code on this site is licensed under the MIT License. The eight existing case images are explicitly excluded from the MIT License: rights remain with their respective rights holders, and permission to redistribute them is still being confirmed. If you have a copyright concern, please notify the maintainers through GitHub Issues once the repository is public, so they can investigate and take down the material when appropriate."
+      "zh": "本站代码与八张原创案例插画采用 MIT 许可证。再分发时请保留版权及许可声明。如发现版权问题，请在仓库公开后通过 GitHub Issues 联系维护者，以便其核实并在适当情况下移除相关内容。",
+      "en": "The site code and eight original case illustrations are licensed under MIT. Retain the copyright and license notices when redistributing them. If you have a copyright concern, please notify the maintainers through GitHub Issues once the repository is public, so they can investigate and take down the material when appropriate."
     },
     "copyrightFeedback": {
       "zh": "通过 GitHub Issues 反馈版权问题",
@@ -541,8 +541,8 @@
       "en": "Slides"
     },
     "image": {
-      "zh": "AI 生图",
-      "en": "AI visuals"
+      "zh": "原创插画",
+      "en": "Original illustrations"
     },
     "motion": {
       "zh": "动态视觉",

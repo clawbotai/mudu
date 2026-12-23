@@ -37,6 +37,6 @@ Linux 环境可用 `npx playwright install --with-deps chromium` 同时安装浏
 
 ## 许可与图片版权
 
-项目代码采用 [MIT 许可证](LICENSE)。`assets/cases/` 中八张现有案例图明确排除在 MIT 许可范围之外，权利归各自原权利人，再分发授权仍在确认中。这项声明不授予图片使用许可。[第三方声明](THIRD_PARTY_NOTICES.md)
+项目代码与 `assets/cases/` 的八张原创案例插画采用 [MIT 许可证](LICENSE)。复制、修改和再分发时需保留版权与许可声明。逐图出处、署名和 SHA-256 见 [第三方及素材声明](THIRD_PARTY_NOTICES.md)。
 
 如有版权问题，仓库公开后请[通过 GitHub Issues 通知维护者](https://github.com/clawbotai/mudu/issues/new?template=copyright.yml)。请注明案例或图片位置，避免公开个人信息。维护者会核实，并在需要时下架相关素材。

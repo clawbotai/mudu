@@ -32,8 +32,8 @@
       "en": "Saturation can be quiet when shadow gives it room."
     },
     "explanation": {
-      "zh": "斜影建立秩序，墙面细微颗粒保留了光的重量；少量蓝色足以平衡红土。",
-      "en": "A diagonal shadow organizes the frame. Mineral grain gives light weight; a small blue field balances the red."
+      "zh": "红土墙的细颗粒在斜影两侧仍然可见，淡色墙衬托上方的钴蓝。另一幅用亮边和光斑压过了墙面肌理。",
+      "en": "Fine grain survives on both sides of the diagonal shadow, while a pale wall sets off the cobalt sky. In the other image, bright outlines and flare overwhelm the wall texture."
     },
     "redlines": [
       {
@@ -41,30 +41,30 @@
           "zh": "斜影留白",
           "en": "Shadow as negative space"
         },
-        "x": 70,
-        "y": 68,
-        "tx": 66,
-        "ty": 83
+        "x": 71,
+        "y": 83,
+        "tx": 59,
+        "ty": 91
       },
       {
         "label": {
           "zh": "哑光红土",
           "en": "Matte terracotta"
         },
-        "x": 28,
-        "y": 42,
-        "tx": 8,
-        "ty": 22
+        "x": 18,
+        "y": 27,
+        "tx": 5,
+        "ty": 12
       },
       {
         "label": {
-          "zh": "钴蓝边界",
-          "en": "Cobalt boundary"
+          "zh": "钴蓝天空",
+          "en": "Cobalt sky"
         },
-        "x": 62,
-        "y": 15,
-        "tx": 69,
-        "ty": 7
+        "x": 70,
+        "y": 13,
+        "tx": 80,
+        "ty": 5
       }
     ],
     "tags": [
@@ -102,6 +102,16 @@
     "images": {
       "bad": "./assets/cases/barragan-a.jpg",
       "good": "./assets/cases/barragan-b.jpg"
+    },
+    "imageAlt": {
+      "bad": {
+        "zh": "橙色墙围成的庭院，天空有白色光斑。",
+        "en": "An orange-walled courtyard with a white flare in the sky."
+      },
+      "good": {
+        "zh": "红土墙、淡色墙和蓝色天空，地面横过一道斜影。",
+        "en": "Terracotta and pale walls under a blue sky, with a diagonal shadow across the ground."
+      }
     }
   },
   {
@@ -137,8 +147,8 @@
       "en": "Texture comes from light direction, not shine."
     },
     "explanation": {
-      "zh": "单颗柿子的暖色已经足够。粗陶与洞石由同一侧光塑形，空白使触感更清楚。",
-      "en": "One warm persimmon is enough. Side light models the clay and stone; open space makes their texture legible."
+      "zh": "左侧柔光在陶瓶上缓慢过渡，柿子是唯一鲜明的暖色。另一幅的冷暖强光在器皿上留下大面积亮斑，压过了表面肌理。",
+      "en": "Soft light from the left rolls across the clay, and the persimmon supplies the only strong warm accent. In the other image, bright mixed lighting puts large specular highlights ahead of surface texture."
     },
     "redlines": [
       {
@@ -146,30 +156,30 @@
           "zh": "漫射侧光",
           "en": "Diffuse side light"
         },
-        "x": 22,
-        "y": 49,
-        "tx": 7,
-        "ty": 28
+        "x": 14,
+        "y": 36,
+        "tx": 6,
+        "ty": 14
       },
       {
         "label": {
           "zh": "单一暖色焦点",
           "en": "Single warm focal point"
         },
-        "x": 44,
-        "y": 67,
+        "x": 54,
+        "y": 74,
         "tx": 64,
-        "ty": 47
+        "ty": 54
       },
       {
         "label": {
           "zh": "空气与留白",
           "en": "Air and space"
         },
-        "x": 75,
-        "y": 34,
-        "tx": 65,
-        "ty": 17
+        "x": 78,
+        "y": 33,
+        "tx": 66,
+        "ty": 16
       }
     ],
     "tags": [
@@ -189,8 +199,8 @@
           "en": "Matte ceramic"
         },
         "content": {
-          "zh": "unglazed ceramic, travertine pores, tactile imperfections",
-          "en": "unglazed ceramic, travertine pores, tactile imperfections"
+          "zh": "无釉粗陶、可见细颗粒、柔和高光。",
+          "en": "Unglazed clay, visible fine grain, soft highlights."
         }
       },
       {
@@ -199,14 +209,24 @@
           "en": "One focal point"
         },
         "content": {
-          "zh": "one persimmon, muted surroundings, spacious composition",
-          "en": "one persimmon, muted surroundings, spacious composition"
+          "zh": "一颗柿子、低饱和背景、宽松构图。",
+          "en": "One persimmon, a muted background, and ample space."
         }
       }
     ],
     "images": {
       "bad": "./assets/cases/stilllife-a.jpg",
       "good": "./assets/cases/stilllife-b.jpg"
+    },
+    "imageAlt": {
+      "bad": {
+        "zh": "蓝粉色背景前的亮面瓶和橙色果实。",
+        "en": "A glossy vase and an orange fruit against a blue-pink backdrop."
+      },
+      "good": {
+        "zh": "暖灰背景前的陶瓶和一颗柿子。",
+        "en": "A clay vase and a persimmon against a warm gray backdrop."
+      }
     }
   },
   {
@@ -215,8 +235,8 @@
     "medium": "image",
     "kind": "image",
     "title": {
-      "zh": "人像光影与去塑料感",
-      "en": "Portrait light without plastic skin"
+      "zh": "人像插画的光影层级",
+      "en": "Light hierarchy in portrait illustration"
     },
     "reasons": [
       {
@@ -238,12 +258,12 @@
     ],
     "answerReason": 1,
     "insight": {
-      "zh": "让光引导视线，让肌理保留真实。",
-      "en": "Let light guide the eye and texture keep it real."
+      "zh": "把最明晰的明暗关系留给脸部，让背景退后。",
+      "en": "Give the clearest light and shadow to the face and let the background recede."
     },
     "explanation": {
-      "zh": "脸部是第一落点，背景暖灯是次级节奏。保留毛孔与衣料，人物才不会变成蜡像。",
-      "en": "The face leads; warm background lamps set a secondary rhythm. Skin and fabric texture keep the sitter human."
+      "zh": "窗侧光把脸部从墨绿背景中分离，低亮度的小灯留在次级。另一幅的彩色窗格、圆灯和横条与面部争夺注意力。",
+      "en": "Side light lifts the face from the muted green background, leaving the small lamp secondary. In the other image, colored window panels, lights and bars compete with the face."
     },
     "redlines": [
       {
@@ -251,41 +271,41 @@
           "zh": "面部第一落点",
           "en": "Face as first focus"
         },
-        "x": 53,
-        "y": 31,
-        "tx": 67,
-        "ty": 16
+        "x": 46,
+        "y": 47,
+        "tx": 60,
+        "ty": 36
       },
       {
         "label": {
-          "zh": "自然肤质",
-          "en": "Natural skin texture"
+          "zh": "次级灯光",
+          "en": "Secondary light"
         },
-        "x": 57,
-        "y": 40,
-        "tx": 69,
-        "ty": 51
+        "x": 81,
+        "y": 36,
+        "tx": 72,
+        "ty": 17
       },
       {
         "label": {
           "zh": "窗侧明暗",
-          "en": "Window-side falloff"
+          "en": "Window-side light"
         },
-        "x": 30,
-        "y": 40,
-        "tx": 6,
-        "ty": 23
+        "x": 36,
+        "y": 42,
+        "tx": 24,
+        "ty": 21
       }
     ],
     "tags": [
       {
         "label": {
-          "zh": "自然肤质",
-          "en": "Natural skin"
+          "zh": "主次光比",
+          "en": "Light hierarchy"
         },
         "content": {
-          "zh": "visible pores, no beauty retouching, editorial portrait",
-          "en": "visible pores, no beauty retouching, editorial portrait"
+          "zh": "提亮面部，压低背景灯亮度。",
+          "en": "Light the face and dim the background lamp."
         }
       },
       {
@@ -294,24 +314,34 @@
           "en": "Relaxed gaze"
         },
         "content": {
-          "zh": "candid gaze away from camera, relaxed posture",
-          "en": "candid gaze away from camera, relaxed posture"
+          "zh": "侧脸看向窗外，给视线留空间。",
+          "en": "Turn the profile toward the window and leave room for the gaze."
         }
       },
       {
         "label": {
-          "zh": "阴天窗光",
-          "en": "Overcast window"
+          "zh": "克制色彩",
+          "en": "Restrained color"
         },
         "content": {
-          "zh": "35mm lens, overcast window light, restrained contrast",
-          "en": "35mm lens, overcast window light, restrained contrast"
+          "zh": "暖肤色搭配低饱和墨绿背景。",
+          "en": "Pair warm skin tones with a muted green background."
         }
       }
     ],
     "images": {
       "bad": "./assets/cases/portrait-a.jpg",
       "good": "./assets/cases/portrait-b.jpg"
+    },
+    "imageAlt": {
+      "bad": {
+        "zh": "侧脸人像，背景有粉色窗格、蓝色横条和橙色圆灯。",
+        "en": "A face in profile beside a pink window, blue bars and an amber light."
+      },
+      "good": {
+        "zh": "侧脸人像，左侧有浅色窗格，右侧有一盏小灯。",
+        "en": "A face in profile with a pale window on the left and a small light on the right."
+      }
     }
   },
   {
@@ -347,39 +377,39 @@
       "en": "Darkness is a pause in the story."
     },
     "explanation": {
-      "zh": "暖光只照亮一个故事，深绿暗部收住街角的杂讯。焦点偏离正中，视线有了进入的路径。",
-      "en": "Warm light illuminates one story. Emerald shadows quiet the street; off-center placement gives the eye a way in."
+      "zh": "橱窗偏在左侧，暖光和地面倒影把视线引向人影；右侧保留深绿色暗部。另一幅把亮牌填满两侧，打断了从街面到橱窗的观看路径。",
+      "en": "The window sits left of center. Its warm light and reflections lead to a figure, with dark green space on the right. In the other image, bright signs fill both sides and interrupt the path from street to window."
     },
     "redlines": [
       {
         "label": {
-          "zh": "暖光叙事核心",
-          "en": "Warm narrative center"
+          "zh": "橱窗里的人影",
+          "en": "Figure in the window"
         },
-        "x": 46,
-        "y": 48,
-        "tx": 63,
-        "ty": 27
+        "x": 44,
+        "y": 59,
+        "tx": 48,
+        "ty": 37
       },
       {
         "label": {
-          "zh": "暗部呼吸",
-          "en": "Breathing darks"
+          "zh": "右侧暗部",
+          "en": "Right-hand shadow"
         },
         "x": 81,
-        "y": 64,
-        "tx": 65,
-        "ty": 81
+        "y": 57,
+        "tx": 70,
+        "ty": 79
       },
       {
         "label": {
-          "zh": "三分法落点",
-          "en": "Off-center focus"
+          "zh": "地面倒影",
+          "en": "Reflected light"
         },
-        "x": 41,
-        "y": 57,
+        "x": 28,
+        "y": 83,
         "tx": 7,
-        "ty": 75
+        "ty": 93
       }
     ],
     "tags": [
@@ -389,18 +419,18 @@
           "en": "Preserve darks"
         },
         "content": {
-          "zh": "deep emerald shadows, no lifted blacks",
-          "en": "deep emerald shadows, no lifted blacks"
+          "zh": "右侧街面保留深绿暗部。",
+          "en": "Keep deep green shadows on the right of the street."
         }
       },
       {
         "label": {
-          "zh": "钨丝暖光",
-          "en": "Tungsten glow"
+          "zh": "单一暖光",
+          "en": "One warm light"
         },
         "content": {
-          "zh": "warm tungsten practicals, restrained bloom",
-          "en": "warm tungsten practicals, restrained bloom"
+          "zh": "集中照亮一扇橱窗，让倒影延伸光线方向。",
+          "en": "Light one shop window and let reflections carry the direction of the light."
         }
       },
       {
@@ -409,14 +439,24 @@
           "en": "Quiet corner"
         },
         "content": {
-          "zh": "quiet corner noodle shop, one figure, cinematic 35mm",
-          "en": "quiet corner noodle shop, one figure, cinematic 35mm"
+          "zh": "一扇橱窗、一个人影，焦点偏左。",
+          "en": "One shop window, one figure, and a focal point left of center."
         }
       }
     ],
     "images": {
       "bad": "./assets/cases/nocturne-a.jpg",
       "good": "./assets/cases/nocturne-b.jpg"
+    },
+    "imageAlt": {
+      "bad": {
+        "zh": "夜间店面，窗边两侧有多块粉蓝色亮牌。",
+        "en": "A shop at night with pink and blue signs surrounding the window."
+      },
+      "good": {
+        "zh": "墨绿色街角，一扇暖色橱窗里有一个人影。",
+        "en": "A figure inside a warm shop window on a dark green street corner."
+      }
     }
   },
   {

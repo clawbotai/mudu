@@ -34,7 +34,7 @@ export function clinicView(root, c, model, dailyItem = null) {
   const expertValues = Object.fromEntries(item.parameters.map(p => [p.id, Number(((p.target[0] + p.target[1]) / 2).toFixed(3))]));
   // Discrete controls always use a valid option, not a midpoint between options.
   item.parameters.filter(p => p.kind !== 'range').forEach(p => { expertValues[p.id] = p.target[0]; });
-  root.innerHTML = `${!dailyItem ? titleBlock(c.t('clinicTitle'), c.t('clinicIntro')) : ''}${!dailyItem ? `<div class="case-tabs">${c.data.clinic.map((row, i) => `<button data-case="${row.id}" class="${row.id === item.id ? 'active' : ''}" aria-pressed="${row.id === item.id}">${String(i + 1).padStart(2, '0')} <span>${esc(c.tr(row.title))}</span></button>`).join('')}</div>` : ''}<section><div class="work-heading"><div><p class="eyebrow">${esc(c.tr(c.data.i18n.dimensions[item.dimension]))} · ${esc(c.tr(c.data.i18n.media[item.medium]))}</p><h2>${esc(c.tr(item.title))}</h2></div></div><div class="clinic-layout"><form class="clinic-controls" onsubmit="return false">${item.parameters.map(p => `<div class="parameter"><label for="param-${p.id}"><span>${esc(c.tr(p.label))}</span><output data-output="${p.id}" class="mono"></output></label>${p.kind === 'toggle' ? `<input id="param-${p.id}" type="checkbox" role="switch" data-param="${p.id}" ${state.values[p.id] ? 'checked' : ''}>` : p.kind === 'select' ? `<select id="param-${p.id}" data-param="${p.id}">${options(p.options, state.values[p.id], c.tr)}</select>` : `<input id="param-${p.id}" type="range" min="${p.min}" max="${p.max}" step="${p.step}" value="${state.values[p.id]}" data-param="${p.id}">`}<div class="parameter-ends mono">${p.kind === 'range' ? `<span>${p.min}${p.unit}</span><span>${p.max}${p.unit}</span>` : ''}</div></div>`).join('')}<button type="button" class="button ink" data-submit>${c.t('submit')}</button><button type="button" class="text-button" data-reset>${c.t('reset')}</button></form><div class="clinic-preview-area"><div class="preview-toolbar"><span data-version class="eyebrow"></span><label class="inline-check"><input type="checkbox" data-grid ${state.grid ? 'checked' : ''}>${c.t('grid')}</label></div><div class="art-frame clinic-preview" data-preview></div><div class="preview-actions"><button class="button" data-expert ${!state.submitted ? 'hidden' : ''} aria-pressed="${state.expert}"></button><button class="text-button" data-copy>${c.t('copyCSS')}</button></div><section data-diagnostics aria-live="polite"></section></div></div><div class="clinic-bottom">${saveButton(c, item.id)}${dailyItem ? `<button class="text-button" data-advance ${!state.submitted ? 'hidden' : ''}>${c.t('finish')}</button>` : ''}</div></section>`;
+  root.innerHTML = `${!dailyItem ? titleBlock(c.t('clinicTitle'), c.t('clinicIntro')) : ''}${!dailyItem ? `<div class="case-tabs">${c.data.clinic.map((row, i) => `<button data-case="${row.id}" class="${row.id === item.id ? 'active' : ''}" aria-pressed="${row.id === item.id}">${String(i + 1).padStart(2, '0')} <span>${esc(c.tr(row.title))}</span></button>`).join('')}</div>` : ''}<section><div class="work-heading"><div><p class="eyebrow">${esc(c.tr(c.data.i18n.dimensions[item.dimension]))} · ${esc(c.tr(c.data.i18n.media[item.medium]))}</p><h2>${esc(c.tr(item.title))}</h2></div></div><div class="clinic-layout"><form class="clinic-controls">${item.parameters.map(p => `<div class="parameter"><label for="param-${p.id}"><span>${esc(c.tr(p.label))}</span><output data-output="${p.id}" class="mono"></output></label>${p.kind === 'toggle' ? `<input id="param-${p.id}" type="checkbox" role="switch" data-param="${p.id}" ${state.values[p.id] ? 'checked' : ''}>` : p.kind === 'select' ? `<select id="param-${p.id}" data-param="${p.id}">${options(p.options, state.values[p.id], c.tr)}</select>` : `<input id="param-${p.id}" type="range" min="${p.min}" max="${p.max}" step="${p.step}" value="${state.values[p.id]}" data-param="${p.id}">`}<div class="parameter-ends mono">${p.kind === 'range' ? `<span>${p.min}${p.unit}</span><span>${p.max}${p.unit}</span>` : ''}</div></div>`).join('')}<button type="submit" class="button ink" data-submit>${c.t('submit')}</button><button type="button" class="text-button" data-reset>${c.t('reset')}</button></form><div class="clinic-preview-area"><div class="preview-toolbar"><span data-version class="eyebrow"></span><label class="inline-check"><input type="checkbox" data-grid ${state.grid ? 'checked' : ''}>${c.t('grid')}</label></div><div class="art-frame clinic-preview" data-preview></div><div class="preview-actions"><button class="button" data-expert ${!state.submitted ? 'hidden' : ''} aria-pressed="${state.expert}"></button><button class="text-button" data-copy>${c.t('copyCSS')}</button></div><section data-diagnostics aria-live="polite"></section></div></div><div class="clinic-bottom">${saveButton(c, item.id)}${dailyItem ? `<button class="text-button" data-advance ${!state.submitted ? 'hidden' : ''}>${c.t('finish')}</button>` : ''}</div></section>`;
   const expert = root.querySelector('[data-expert]');
   const advance = root.querySelector('[data-advance]');
   const draw = () => {
@@ -57,8 +57,9 @@ export function clinicView(root, c, model, dailyItem = null) {
   });
   root.querySelector('[data-grid]').onchange = event => { state.grid = event.target.checked; draw(); };
   expert.onclick = () => { state.expert = !state.expert; draw(); };
-  const submitButton = root.querySelector('[data-submit]');
-  submitButton.onclick = () => {
+  const form = root.querySelector('.clinic-controls');
+  form.addEventListener('submit', event => {
+    event.preventDefault();
     const values = state.values;
     const result = evaluateClinic(item, values);
     const row = { id: stateKey, caseId: item.id, dimension: item.dimension, type: 'clinic', correct: result.score >= 80, reasonCorrect: true };
@@ -71,11 +72,11 @@ export function clinicView(root, c, model, dailyItem = null) {
         state.submitted = dailyItem ? record : true;
         state.expert = false;
       }
-      if (submitButton.isConnected) draw();
+      if (form.isConnected) draw();
       else c.render();
     };
     return dailyItem ? c.updateDaily(submit) : c.write(submit);
-  };
+  });
   root.querySelector('[data-reset]').onclick = () => { delete c.sessions[stateKey]; c.render(); };
   root.querySelector('[data-copy]').onclick = () => copy(clinicCSS(item, state.values), c);
   const entry = () => ({ id: item.id, category: 'rule', title: item.title, content: { zh: `我的校准参数（${evaluateClinic(item, state.values).score}/100）\n${clinicCSS(item, state.values)}`, en: `My calibrated parameters (${evaluateClinic(item, state.values).score}/100)\n${clinicCSS(item, state.values)}` } });

@@ -466,11 +466,11 @@ try {
     await assertStep(page, 3, clinic);
     await setClinicValues(page, clinic, target);
     await holdWrites(page);
-    await page.locator('[data-submit]').evaluate(button => { window.pendingClinic = button.onclick(); });
+    await page.locator('[data-submit]').click();
     await waitForQueuedWrites(page, 1);
     await setClinicValues(page, clinic, offTarget);
     await releaseWrites(page);
-    await page.evaluate(() => window.pendingClinic);
+    await page.evaluate(() => navigator.locks.request('mudu.daily', () => {}));
     assert.deepEqual((await readPractice(page)).records.filter(row => row.type === 'clinic').map(row => row.correct), [true]);
     assert.equal(await page.locator('.score-number').count(), 0);
     assert.equal(await page.locator('[data-advance]').isVisible(), false);
@@ -572,7 +572,7 @@ try {
     await page.setViewportSize({ width: 390, height: 844 });
     await go('daily');
     const notice = page.locator('.copyright-notice');
-    for (const [language, wording] of [['zh', /MIT.*原权利人/], ['en', /MIT.*(?:rights|Rights).*holders/]]) {
+    for (const [language, wording] of [['zh', /原创案例插画采用 MIT.*版权及许可声明/], ['en', /original case illustrations are licensed under MIT.*copyright and license notices/]]) {
       await lang(language);
       assert.ok(await notice.isVisible());
       assert.match(await notice.innerText(), wording);
