@@ -1,0 +1,25 @@
+name: 问题反馈
+description: 报告可复现的功能或界面问题
+body:
+  - type: markdown
+    attributes:
+      value: 安全问题请参阅 SECURITY.md。请使用模拟数据，删除日志和截图中的个人信息。
+  - type: input
+    id: environment
+    attributes:
+      label: 版本、浏览器和系统
+      description: 请注明界面语言，以及应用运行于站点根路径还是子路径。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 实际与预期结果
+    validations:
+      required: true

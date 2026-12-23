@@ -1,0 +1,164 @@
+[
+  {
+    "id": "classic-barragan",
+    "theme": "barragan",
+    "title": {
+      "zh": "路易斯·巴拉甘 · 建筑光影",
+      "en": "Luis Barragán · architectural light"
+    },
+    "description": {
+      "zh": "用阴影承载高饱和，用比例取代装饰。",
+      "en": "Let shadow carry saturation; let proportion replace decoration."
+    },
+    "palette": [
+      {
+        "color": "#D6D1C5",
+        "ratio": 62,
+        "label": {
+          "zh": "暖灰与阴影",
+          "en": "Warm gray & shadow"
+        }
+      },
+      {
+        "color": "#A84D39",
+        "ratio": 28,
+        "label": {
+          "zh": "哑光红土",
+          "en": "Matte terracotta"
+        }
+      },
+      {
+        "color": "#263E69",
+        "ratio": 10,
+        "label": {
+          "zh": "深钴蓝",
+          "en": "Deep cobalt"
+        }
+      }
+    ],
+    "headline": {
+      "zh": "光落下的地方",
+      "en": "Where light settles"
+    },
+    "subtitle": {
+      "zh": "空间、色彩与时间的共处",
+      "en": "Space, color and time in conversation"
+    },
+    "webTitle": {
+      "zh": "为生活，留一片安静。",
+      "en": "Make room for a quieter life."
+    },
+    "prompt": {
+      "zh": "巴拉甘式建筑空间，62% 暖灰白与深阴影、28% 哑光红土墙、10% 深钴蓝天空；硬边斜影，大面积负空间，矿物粉刷真实肌理，35mm 建筑摄影，无 HDR、无镜头光晕、无装饰堆砌。",
+      "en": "Barragán-inspired architecture; 62% warm gray and deep shadow, 28% matte terracotta, 10% cobalt sky; hard diagonal shadow, generous negative space, tactile mineral stucco, 35mm architectural photography, no HDR, no lens flare, no decorative clutter."
+    }
+  },
+  {
+    "id": "classic-swiss",
+    "theme": "swiss",
+    "title": {
+      "zh": "米勒-布罗克曼 · 瑞士网格",
+      "en": "Müller-Brockmann · the Swiss grid"
+    },
+    "description": {
+      "zh": "以网格建立关系，以字阶制造清晰的观看路径。",
+      "en": "Use a grid to relate elements and scale to direct the eye."
+    },
+    "palette": [
+      {
+        "color": "#F5F4F0",
+        "ratio": 74,
+        "label": {
+          "zh": "宣纸白",
+          "en": "Paper"
+        }
+      },
+      {
+        "color": "#242421",
+        "ratio": 21,
+        "label": {
+          "zh": "炭黑",
+          "en": "Charcoal"
+        }
+      },
+      {
+        "color": "#C93B2B",
+        "ratio": 5,
+        "label": {
+          "zh": "朱红",
+          "en": "Vermilion"
+        }
+      }
+    ],
+    "headline": {
+      "zh": "秩序之中，自有张力。",
+      "en": "Tension within order."
+    },
+    "subtitle": {
+      "zh": "议程 / 观察 · 实验 · 讨论",
+      "en": "Agenda / observe · experiment · discuss"
+    },
+    "webTitle": {
+      "zh": "每一部分，都有位置。",
+      "en": "Every element has its place."
+    },
+    "prompt": {
+      "zh": "瑞士国际主义展览海报，6 栏非对称网格，74% 宣纸白、21% 炭黑、5% 朱红；无衬线字重对比，标题与说明 5:1 字号差，边缘锚定，大面积留白，不居中堆叠、不加阴影。",
+      "en": "Swiss International Style exhibition poster, asymmetric six-column grid, 74% warm paper, 21% charcoal, 5% vermilion; sans-serif weight contrast, 5:1 headline-to-caption scale, edge anchoring, generous white space, no centered stacking, no shadows."
+    }
+  },
+  {
+    "id": "classic-cinema",
+    "theme": "cinema",
+    "title": {
+      "zh": "王家卫 / 杜可风 · 暗调电影",
+      "en": "Wong Kar-wai / Christopher Doyle · moody cinema"
+    },
+    "description": {
+      "zh": "不是让所有地方变亮，而是决定哪里值得被看见。",
+      "en": "Decide what deserves light, and let the rest remain dark."
+    },
+    "palette": [
+      {
+        "color": "#152D27",
+        "ratio": 68,
+        "label": {
+          "zh": "深墨绿",
+          "en": "Deep emerald"
+        }
+      },
+      {
+        "color": "#B3813F",
+        "ratio": 24,
+        "label": {
+          "zh": "钨丝琥珀",
+          "en": "Tungsten amber"
+        }
+      },
+      {
+        "color": "#E6DDC7",
+        "ratio": 8,
+        "label": {
+          "zh": "高光微白",
+          "en": "Soft highlights"
+        }
+      }
+    ],
+    "headline": {
+      "zh": "夜色，自有回声。",
+      "en": "The night has an echo."
+    },
+    "subtitle": {
+      "zh": "新系列发布 / 暗处见光",
+      "en": "New collection / light in the dark"
+    },
+    "webTitle": {
+      "zh": "留住，那一瞬的温度。",
+      "en": "Hold the warmth of a moment."
+    },
+    "prompt": {
+      "zh": "暗调街角电影摄影，68% 深墨绿暗部、24% 暖钨丝琥珀、8% 柔白高光；单一叙事焦点，三分法构图，雨后反射，细腻胶片颗粒，保留纯暗区域，35mm，无粉蓝霓虹堆砌、无过度泛光。",
+      "en": "Moody cinematic street corner, 68% deep emerald shadow, 24% tungsten amber, 8% soft white highlights; one narrative focal point, rule of thirds, rain reflections, fine film grain, preserve deep blacks, 35mm, no cyan-magenta neon clutter, no excessive bloom."
+    }
+  }
+]

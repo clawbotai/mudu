@@ -1,0 +1,830 @@
+[
+  {
+    "id": "arena-barragan",
+    "dimension": "color",
+    "medium": "image",
+    "kind": "image",
+    "title": {
+      "zh": "光影的克制与张力",
+      "en": "Restraint and tension in light"
+    },
+    "reasons": [
+      {
+        "zh": "构图拥挤，负空间不足",
+        "en": "Crowded composition, little negative space"
+      },
+      {
+        "zh": "层级混乱，争夺焦点",
+        "en": "Competing hierarchy, no clear focus"
+      },
+      {
+        "zh": "过度渲染，缺少真实肌理",
+        "en": "Overprocessed light and artificial texture"
+      },
+      {
+        "zh": "间距失衡，缺乏节奏",
+        "en": "Uneven spacing, no rhythmic grouping"
+      }
+    ],
+    "answerReason": 2,
+    "insight": {
+      "zh": "高饱和不等于喧闹，阴影让色彩安静。",
+      "en": "Saturation can be quiet when shadow gives it room."
+    },
+    "explanation": {
+      "zh": "斜影建立秩序，墙面细微颗粒保留了光的重量；少量蓝色足以平衡红土。",
+      "en": "A diagonal shadow organizes the frame. Mineral grain gives light weight; a small blue field balances the red."
+    },
+    "redlines": [
+      {
+        "label": {
+          "zh": "斜影留白",
+          "en": "Shadow as negative space"
+        },
+        "x": 70,
+        "y": 68,
+        "tx": 66,
+        "ty": 83
+      },
+      {
+        "label": {
+          "zh": "哑光红土",
+          "en": "Matte terracotta"
+        },
+        "x": 28,
+        "y": 42,
+        "tx": 8,
+        "ty": 22
+      },
+      {
+        "label": {
+          "zh": "钴蓝边界",
+          "en": "Cobalt boundary"
+        },
+        "x": 62,
+        "y": 15,
+        "tx": 69,
+        "ty": 7
+      }
+    ],
+    "tags": [
+      {
+        "label": {
+          "zh": "阴影留白",
+          "en": "Shadow as space"
+        },
+        "content": {
+          "zh": "让阴影占据画面 40%，不抬亮暗部。",
+          "en": "Let shadow occupy 40% of the frame; preserve dark values."
+        }
+      },
+      {
+        "label": {
+          "zh": "哑光肌理",
+          "en": "Matte texture"
+        },
+        "content": {
+          "zh": "matte stucco, tactile mineral surface, no HDR",
+          "en": "matte stucco, tactile mineral surface, no HDR"
+        }
+      },
+      {
+        "label": {
+          "zh": "色块张力",
+          "en": "Color tension"
+        },
+        "content": {
+          "zh": "warm terracotta against cobalt sky, hard diagonal shadow",
+          "en": "warm terracotta against cobalt sky, hard diagonal shadow"
+        }
+      }
+    ],
+    "images": {
+      "bad": "./assets/cases/barragan-a.jpg",
+      "good": "./assets/cases/barragan-b.jpg"
+    }
+  },
+  {
+    "id": "arena-stilllife",
+    "dimension": "color",
+    "medium": "image",
+    "kind": "image",
+    "title": {
+      "zh": "静物的空气感与肌理",
+      "en": "Air and texture in still life"
+    },
+    "reasons": [
+      {
+        "zh": "构图拥挤，负空间不足",
+        "en": "Crowded composition, little negative space"
+      },
+      {
+        "zh": "层级混乱，争夺焦点",
+        "en": "Competing hierarchy, no clear focus"
+      },
+      {
+        "zh": "过度渲染，缺少真实肌理",
+        "en": "Overprocessed light and artificial texture"
+      },
+      {
+        "zh": "间距失衡，缺乏节奏",
+        "en": "Uneven spacing, no rhythmic grouping"
+      }
+    ],
+    "answerReason": 2,
+    "insight": {
+      "zh": "质感来自光的方向，而非反光的强度。",
+      "en": "Texture comes from light direction, not shine."
+    },
+    "explanation": {
+      "zh": "单颗柿子的暖色已经足够。粗陶与洞石由同一侧光塑形，空白使触感更清楚。",
+      "en": "One warm persimmon is enough. Side light models the clay and stone; open space makes their texture legible."
+    },
+    "redlines": [
+      {
+        "label": {
+          "zh": "漫射侧光",
+          "en": "Diffuse side light"
+        },
+        "x": 22,
+        "y": 49,
+        "tx": 7,
+        "ty": 28
+      },
+      {
+        "label": {
+          "zh": "单一暖色焦点",
+          "en": "Single warm focal point"
+        },
+        "x": 44,
+        "y": 67,
+        "tx": 64,
+        "ty": 47
+      },
+      {
+        "label": {
+          "zh": "空气与留白",
+          "en": "Air and space"
+        },
+        "x": 75,
+        "y": 34,
+        "tx": 65,
+        "ty": 17
+      }
+    ],
+    "tags": [
+      {
+        "label": {
+          "zh": "侧窗漫射",
+          "en": "Window diffusion"
+        },
+        "content": {
+          "zh": "soft side-window light, gentle falloff",
+          "en": "soft side-window light, gentle falloff"
+        }
+      },
+      {
+        "label": {
+          "zh": "粗陶哑光",
+          "en": "Matte ceramic"
+        },
+        "content": {
+          "zh": "unglazed ceramic, travertine pores, tactile imperfections",
+          "en": "unglazed ceramic, travertine pores, tactile imperfections"
+        }
+      },
+      {
+        "label": {
+          "zh": "单一焦点",
+          "en": "One focal point"
+        },
+        "content": {
+          "zh": "one persimmon, muted surroundings, spacious composition",
+          "en": "one persimmon, muted surroundings, spacious composition"
+        }
+      }
+    ],
+    "images": {
+      "bad": "./assets/cases/stilllife-a.jpg",
+      "good": "./assets/cases/stilllife-b.jpg"
+    }
+  },
+  {
+    "id": "arena-portrait",
+    "dimension": "hierarchy",
+    "medium": "image",
+    "kind": "image",
+    "title": {
+      "zh": "人像光影与去塑料感",
+      "en": "Portrait light without plastic skin"
+    },
+    "reasons": [
+      {
+        "zh": "构图拥挤，负空间不足",
+        "en": "Crowded composition, little negative space"
+      },
+      {
+        "zh": "层级混乱，争夺焦点",
+        "en": "Competing hierarchy, no clear focus"
+      },
+      {
+        "zh": "过度渲染，缺少真实肌理",
+        "en": "Overprocessed light and artificial texture"
+      },
+      {
+        "zh": "间距失衡，缺乏节奏",
+        "en": "Uneven spacing, no rhythmic grouping"
+      }
+    ],
+    "answerReason": 1,
+    "insight": {
+      "zh": "让光引导视线，让肌理保留真实。",
+      "en": "Let light guide the eye and texture keep it real."
+    },
+    "explanation": {
+      "zh": "脸部是第一落点，背景暖灯是次级节奏。保留毛孔与衣料，人物才不会变成蜡像。",
+      "en": "The face leads; warm background lamps set a secondary rhythm. Skin and fabric texture keep the sitter human."
+    },
+    "redlines": [
+      {
+        "label": {
+          "zh": "面部第一落点",
+          "en": "Face as first focus"
+        },
+        "x": 53,
+        "y": 31,
+        "tx": 67,
+        "ty": 16
+      },
+      {
+        "label": {
+          "zh": "自然肤质",
+          "en": "Natural skin texture"
+        },
+        "x": 57,
+        "y": 40,
+        "tx": 69,
+        "ty": 51
+      },
+      {
+        "label": {
+          "zh": "窗侧明暗",
+          "en": "Window-side falloff"
+        },
+        "x": 30,
+        "y": 40,
+        "tx": 6,
+        "ty": 23
+      }
+    ],
+    "tags": [
+      {
+        "label": {
+          "zh": "自然肤质",
+          "en": "Natural skin"
+        },
+        "content": {
+          "zh": "visible pores, no beauty retouching, editorial portrait",
+          "en": "visible pores, no beauty retouching, editorial portrait"
+        }
+      },
+      {
+        "label": {
+          "zh": "松弛视线",
+          "en": "Relaxed gaze"
+        },
+        "content": {
+          "zh": "candid gaze away from camera, relaxed posture",
+          "en": "candid gaze away from camera, relaxed posture"
+        }
+      },
+      {
+        "label": {
+          "zh": "阴天窗光",
+          "en": "Overcast window"
+        },
+        "content": {
+          "zh": "35mm lens, overcast window light, restrained contrast",
+          "en": "35mm lens, overcast window light, restrained contrast"
+        }
+      }
+    ],
+    "images": {
+      "bad": "./assets/cases/portrait-a.jpg",
+      "good": "./assets/cases/portrait-b.jpg"
+    }
+  },
+  {
+    "id": "arena-nocturne",
+    "dimension": "space",
+    "medium": "image",
+    "kind": "image",
+    "title": {
+      "zh": "暗调夜色的克制叙事",
+      "en": "A restrained nocturnal story"
+    },
+    "reasons": [
+      {
+        "zh": "构图拥挤，负空间不足",
+        "en": "Crowded composition, little negative space"
+      },
+      {
+        "zh": "层级混乱，争夺焦点",
+        "en": "Competing hierarchy, no clear focus"
+      },
+      {
+        "zh": "过度渲染，缺少真实肌理",
+        "en": "Overprocessed light and artificial texture"
+      },
+      {
+        "zh": "间距失衡，缺乏节奏",
+        "en": "Uneven spacing, no rhythmic grouping"
+      }
+    ],
+    "answerReason": 0,
+    "insight": {
+      "zh": "暗部不是空缺，是叙事的停顿。",
+      "en": "Darkness is a pause in the story."
+    },
+    "explanation": {
+      "zh": "暖光只照亮一个故事，深绿暗部收住街角的杂讯。焦点偏离正中，视线有了进入的路径。",
+      "en": "Warm light illuminates one story. Emerald shadows quiet the street; off-center placement gives the eye a way in."
+    },
+    "redlines": [
+      {
+        "label": {
+          "zh": "暖光叙事核心",
+          "en": "Warm narrative center"
+        },
+        "x": 46,
+        "y": 48,
+        "tx": 63,
+        "ty": 27
+      },
+      {
+        "label": {
+          "zh": "暗部呼吸",
+          "en": "Breathing darks"
+        },
+        "x": 81,
+        "y": 64,
+        "tx": 65,
+        "ty": 81
+      },
+      {
+        "label": {
+          "zh": "三分法落点",
+          "en": "Off-center focus"
+        },
+        "x": 41,
+        "y": 57,
+        "tx": 7,
+        "ty": 75
+      }
+    ],
+    "tags": [
+      {
+        "label": {
+          "zh": "暗部保留",
+          "en": "Preserve darks"
+        },
+        "content": {
+          "zh": "deep emerald shadows, no lifted blacks",
+          "en": "deep emerald shadows, no lifted blacks"
+        }
+      },
+      {
+        "label": {
+          "zh": "钨丝暖光",
+          "en": "Tungsten glow"
+        },
+        "content": {
+          "zh": "warm tungsten practicals, restrained bloom",
+          "en": "warm tungsten practicals, restrained bloom"
+        }
+      },
+      {
+        "label": {
+          "zh": "静谧街角",
+          "en": "Quiet corner"
+        },
+        "content": {
+          "zh": "quiet corner noodle shop, one figure, cinematic 35mm",
+          "en": "quiet corner noodle shop, one figure, cinematic 35mm"
+        }
+      }
+    ],
+    "images": {
+      "bad": "./assets/cases/nocturne-a.jpg",
+      "good": "./assets/cases/nocturne-b.jpg"
+    }
+  },
+  {
+    "id": "arena-hero",
+    "dimension": "hierarchy",
+    "medium": "ui",
+    "kind": "component",
+    "title": {
+      "zh": "产品首屏的 3 秒落点",
+      "en": "The three-second landing page"
+    },
+    "reasons": [
+      {
+        "zh": "构图拥挤，负空间不足",
+        "en": "Crowded composition, little negative space"
+      },
+      {
+        "zh": "层级混乱，争夺焦点",
+        "en": "Competing hierarchy, no clear focus"
+      },
+      {
+        "zh": "过度渲染，缺少真实肌理",
+        "en": "Overprocessed light and artificial texture"
+      },
+      {
+        "zh": "间距失衡，缺乏节奏",
+        "en": "Uneven spacing, no rhythmic grouping"
+      }
+    ],
+    "answerReason": 1,
+    "insight": {
+      "zh": "先让人看见重点，再邀请他行动。",
+      "en": "First direct attention. Then invite action."
+    },
+    "explanation": {
+      "zh": "一致的字号会让所有信息同时喊话。把品牌、承诺与行动分成三个清楚的层级。",
+      "en": "Equal type sizes make every message shout. Give the identity, promise and action three distinct weights."
+    },
+    "redlines": [
+      {
+        "label": {
+          "zh": "唯一主行动点",
+          "en": "One primary action"
+        },
+        "x": 22,
+        "y": 73,
+        "tx": 6,
+        "ty": 88
+      },
+      {
+        "label": {
+          "zh": "字阶对比",
+          "en": "Type scale contrast"
+        },
+        "x": 31,
+        "y": 38,
+        "tx": 60,
+        "ty": 20
+      },
+      {
+        "label": {
+          "zh": "留白呼吸",
+          "en": "Breathing room"
+        },
+        "x": 77,
+        "y": 56,
+        "tx": 66,
+        "ty": 72
+      }
+    ],
+    "tags": [
+      {
+        "label": {
+          "zh": "字号阶梯",
+          "en": "Type scale"
+        },
+        "content": {
+          "zh": "标题 40px，正文 15px；只突出一个行动点。",
+          "en": "Headline 40px, body 15px; emphasize one action."
+        }
+      },
+      {
+        "label": {
+          "zh": "焦点唯一",
+          "en": "Single focus"
+        },
+        "content": {
+          "zh": "One primary CTA; keep secondary actions text-only.",
+          "en": "One primary CTA; keep secondary actions text-only."
+        }
+      },
+      {
+        "label": {
+          "zh": "负空间",
+          "en": "Negative space"
+        },
+        "content": {
+          "zh": "Use at least 48px between hero copy and secondary content.",
+          "en": "Use at least 48px between hero copy and secondary content."
+        }
+      }
+    ],
+    "component": "hero"
+  },
+  {
+    "id": "arena-ppt",
+    "dimension": "space",
+    "medium": "ppt",
+    "kind": "component",
+    "title": {
+      "zh": "季度汇报页的减法",
+      "en": "Subtracting from a quarterly report"
+    },
+    "reasons": [
+      {
+        "zh": "构图拥挤，负空间不足",
+        "en": "Crowded composition, little negative space"
+      },
+      {
+        "zh": "层级混乱，争夺焦点",
+        "en": "Competing hierarchy, no clear focus"
+      },
+      {
+        "zh": "过度渲染，缺少真实肌理",
+        "en": "Overprocessed light and artificial texture"
+      },
+      {
+        "zh": "间距失衡，缺乏节奏",
+        "en": "Uneven spacing, no rhythmic grouping"
+      }
+    ],
+    "answerReason": 0,
+    "insight": {
+      "zh": "留白不是少放，而是让结论站出来。",
+      "en": "Space lets the conclusion stand."
+    },
+    "explanation": {
+      "zh": "三个重点对齐在同一条轴线上；让一组数字承担结论，不再用色块重复制造分组。",
+      "en": "Three points share one axis. Let a single number carry the conclusion instead of repeating groups with colored boxes."
+    },
+    "redlines": [
+      {
+        "label": {
+          "zh": "结论先行",
+          "en": "Conclusion first"
+        },
+        "x": 28,
+        "y": 31,
+        "tx": 7,
+        "ty": 16
+      },
+      {
+        "label": {
+          "zh": "去框对齐",
+          "en": "Unboxed alignment"
+        },
+        "x": 39,
+        "y": 74,
+        "tx": 61,
+        "ty": 88
+      },
+      {
+        "label": {
+          "zh": "安全边距",
+          "en": "Safe margins"
+        },
+        "x": 9,
+        "y": 51,
+        "tx": 13,
+        "ty": 61
+      }
+    ],
+    "tags": [
+      {
+        "label": {
+          "zh": "结论先行",
+          "en": "Conclusion first"
+        },
+        "content": {
+          "zh": "用一句判断作标题，图表与数据只做论据。",
+          "en": "Use a conclusion as the headline; data provides evidence."
+        }
+      },
+      {
+        "label": {
+          "zh": "去框分组",
+          "en": "Unboxed groups"
+        },
+        "content": {
+          "zh": "Remove enclosing cards; group with spacing and hairlines.",
+          "en": "Remove enclosing cards; group with spacing and hairlines."
+        }
+      },
+      {
+        "label": {
+          "zh": "边距统一",
+          "en": "Consistent margins"
+        },
+        "content": {
+          "zh": "Use a 48px safe margin and one shared alignment axis.",
+          "en": "Use a 48px safe margin and one shared alignment axis."
+        }
+      }
+    ],
+    "component": "ppt"
+  },
+  {
+    "id": "arena-card",
+    "dimension": "rhythm",
+    "medium": "ui",
+    "kind": "component",
+    "title": {
+      "zh": "数据指标卡的分组呼吸",
+      "en": "Breathing room in data"
+    },
+    "reasons": [
+      {
+        "zh": "构图拥挤，负空间不足",
+        "en": "Crowded composition, little negative space"
+      },
+      {
+        "zh": "层级混乱，争夺焦点",
+        "en": "Competing hierarchy, no clear focus"
+      },
+      {
+        "zh": "过度渲染，缺少真实肌理",
+        "en": "Overprocessed light and artificial texture"
+      },
+      {
+        "zh": "间距失衡，缺乏节奏",
+        "en": "Uneven spacing, no rhythmic grouping"
+      }
+    ],
+    "answerReason": 3,
+    "insight": {
+      "zh": "亲密的靠近，独立的留开。",
+      "en": "Keep related things close; separate the rest."
+    },
+    "explanation": {
+      "zh": "指标、趋势、说明分别成组。稳定的 8px 模数让眼睛知道哪里停、哪里继续。",
+      "en": "Metric, trend and note form distinct groups. An 8px rhythm tells the eye where to stop and continue."
+    },
+    "redlines": [
+      {
+        "label": {
+          "zh": "8px 模数",
+          "en": "8px spacing unit"
+        },
+        "x": 26,
+        "y": 43,
+        "tx": 6,
+        "ty": 27
+      },
+      {
+        "label": {
+          "zh": "弱化次级",
+          "en": "Secondary restraint"
+        },
+        "x": 63,
+        "y": 70,
+        "tx": 65,
+        "ty": 86
+      },
+      {
+        "label": {
+          "zh": "数字与单位",
+          "en": "Number and unit"
+        },
+        "x": 39,
+        "y": 53,
+        "tx": 63,
+        "ty": 31
+      }
+    ],
+    "tags": [
+      {
+        "label": {
+          "zh": "8px 模数",
+          "en": "8px rhythm"
+        },
+        "content": {
+          "zh": "gap: 8px; padding: 32px; section-gap: 24px;",
+          "en": "gap: 8px; padding: 32px; section-gap: 24px;"
+        }
+      },
+      {
+        "label": {
+          "zh": "数字主导",
+          "en": "Number leads"
+        },
+        "content": {
+          "zh": "Main metric 48px / 500; label 12px / 400.",
+          "en": "Main metric 48px / 500; label 12px / 400."
+        }
+      },
+      {
+        "label": {
+          "zh": "轻分隔",
+          "en": "Light separation"
+        },
+        "content": {
+          "zh": "border-top: 1px solid #DDDAD2; no nested borders;",
+          "en": "border-top: 1px solid #DDDAD2; no nested borders;"
+        }
+      }
+    ],
+    "component": "card"
+  },
+  {
+    "id": "arena-poster",
+    "dimension": "space",
+    "medium": "ppt",
+    "kind": "component",
+    "title": {
+      "zh": "展讯海报的视觉动线",
+      "en": "A path through a Swiss poster"
+    },
+    "reasons": [
+      {
+        "zh": "构图拥挤，负空间不足",
+        "en": "Crowded composition, little negative space"
+      },
+      {
+        "zh": "层级混乱，争夺焦点",
+        "en": "Competing hierarchy, no clear focus"
+      },
+      {
+        "zh": "过度渲染，缺少真实肌理",
+        "en": "Overprocessed light and artificial texture"
+      },
+      {
+        "zh": "间距失衡，缺乏节奏",
+        "en": "Uneven spacing, no rhythmic grouping"
+      }
+    ],
+    "answerReason": 0,
+    "insight": {
+      "zh": "不对称的秩序，比居中的平均更有力。",
+      "en": "Asymmetric order outperforms centered sameness."
+    },
+    "explanation": {
+      "zh": "大字负责远看，小字负责走近阅读。非对称网格把两种观看距离连成一条清晰动线。",
+      "en": "Large type reads from afar; small type rewards a closer look. An asymmetric grid connects the two distances."
+    },
+    "redlines": [
+      {
+        "label": {
+          "zh": "强弱字号",
+          "en": "Type contrast"
+        },
+        "x": 31,
+        "y": 32,
+        "tx": 64,
+        "ty": 15
+      },
+      {
+        "label": {
+          "zh": "网格轴线",
+          "en": "Grid axis"
+        },
+        "x": 16,
+        "y": 66,
+        "tx": 6,
+        "ty": 84
+      },
+      {
+        "label": {
+          "zh": "边缘张力",
+          "en": "Edge tension"
+        },
+        "x": 74,
+        "y": 58,
+        "tx": 64,
+        "ty": 76
+      }
+    ],
+    "tags": [
+      {
+        "label": {
+          "zh": "非对称网格",
+          "en": "Asymmetric grid"
+        },
+        "content": {
+          "zh": "Use a 6-column grid; anchor headline on column 1.",
+          "en": "Use a 6-column grid; anchor headline on column 1."
+        }
+      },
+      {
+        "label": {
+          "zh": "字号张力",
+          "en": "Scale tension"
+        },
+        "content": {
+          "zh": "Headline-to-caption size ratio ≥ 5:1.",
+          "en": "Headline-to-caption size ratio ≥ 5:1."
+        }
+      },
+      {
+        "label": {
+          "zh": "边缘锚定",
+          "en": "Edge anchoring"
+        },
+        "content": {
+          "zh": "Align event metadata to a shared outer edge.",
+          "en": "Align event metadata to a shared outer edge."
+        }
+      }
+    ],
+    "component": "poster"
+  }
+]

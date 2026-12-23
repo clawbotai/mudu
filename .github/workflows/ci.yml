@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 签出
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+
+      - name: 设置 Node.js 22
+        uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: 安装
+        run: npm ci
+
+      - name: 为 Playwright 安装 Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: 静态检查
+        run: npm test
+
+      - name: 浏览器测试
+        run: npm run test:browser
+
+      - name: 构建
+        run: npm run build

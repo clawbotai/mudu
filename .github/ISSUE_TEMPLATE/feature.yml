@@ -1,0 +1,15 @@
+name: 功能建议
+description: 建议改进训练、档案或使用体验
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景和遇到的问题
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望实现的改进
+    validations:
+      required: true

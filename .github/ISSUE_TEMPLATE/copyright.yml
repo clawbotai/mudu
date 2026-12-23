@@ -1,0 +1,19 @@
+name: 图片版权反馈
+description: 通知维护者核实案例图片的权属或使用许可
+body:
+  - type: markdown
+    attributes:
+      value: 此 Issue 公开可见。请勿填写私人联系方式或上传身份证明、合同等非公开材料。
+  - type: input
+    id: image
+    attributes:
+      label: 案例标题、图片文件名或页面链接
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: 需要核实的版权问题
+      description: 如有可公开查阅的来源或权属信息，请提供链接。
+    validations:
+      required: true

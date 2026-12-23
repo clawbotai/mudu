@@ -1,0 +1,552 @@
+{
+  "ui": {
+    "brand": {
+      "zh": "目度",
+      "en": "目度 · MUDU"
+    },
+    "daily": {
+      "zh": "今日训练",
+      "en": "Daily"
+    },
+    "arena": {
+      "zh": "盲测",
+      "en": "Arena"
+    },
+    "clinic": {
+      "zh": "排版诊所",
+      "en": "Clinic"
+    },
+    "motion": {
+      "zh": "动效节律",
+      "en": "Motion"
+    },
+    "lexicon": {
+      "zh": "转译与词库",
+      "en": "Lexicon"
+    },
+    "dailyTitle": {
+      "zh": "让眼睛，长出自己的尺度。",
+      "en": "Give your eye a measure of its own."
+    },
+    "dailyIntro": {
+      "zh": "五分钟。三次判断，一次动手。把直觉变成说得清的判断力。",
+      "en": "Five minutes. Three judgments, one adjustment. Turn instinct into an articulate eye."
+    },
+    "dailyMeta": {
+      "zh": "每日短训 · 约 5 分钟",
+      "en": "Daily practice · about 5 min"
+    },
+    "shuffle": {
+      "zh": "换一组",
+      "en": "Another set"
+    },
+    "stepObserve": {
+      "zh": "观察",
+      "en": "Observe"
+    },
+    "stepName": {
+      "zh": "归因",
+      "en": "Name"
+    },
+    "stepTune": {
+      "zh": "微调",
+      "en": "Refine"
+    },
+    "stepKeep": {
+      "zh": "沉淀",
+      "en": "Keep"
+    },
+    "arenaTitle": {
+      "zh": "在差别里，练习判断。",
+      "en": "Learn to see the difference."
+    },
+    "arenaIntro": {
+      "zh": "先凭直觉选一幅，再说清另一幅为什么失分。",
+      "en": "Trust your eye first. Then name what holds the other work back."
+    },
+    "choose": {
+      "zh": "哪一幅，更经得起看？",
+      "en": "Which one holds your attention?"
+    },
+    "reason": {
+      "zh": "另一幅的核心问题是什么？",
+      "en": "What is the other work’s central weakness?"
+    },
+    "selected": {
+      "zh": "已选择",
+      "en": "Selected"
+    },
+    "legacyArenaChoice": {
+      "zh": "旧记录只保存了判断和归因结果。",
+      "en": "This older record contains only the judgment and diagnosis results."
+    },
+    "correct": {
+      "zh": "判断一致",
+      "en": "Judgment aligned"
+    },
+    "incorrect": {
+      "zh": "换个视角",
+      "en": "A different perspective"
+    },
+    "reasonCorrect": {
+      "zh": "归因准确",
+      "en": "Diagnosis aligned"
+    },
+    "reasonWrong": {
+      "zh": "归因仍需校准",
+      "en": "Refine your diagnosis"
+    },
+    "blindspot": {
+      "zh": "直觉到位，但诊断词可更精准",
+      "en": "Your instinct is right; your diagnosis can be sharper."
+    },
+    "benchmark": {
+      "zh": "优胜基准",
+      "en": "Reference"
+    },
+    "showLines": {
+      "zh": "显示辅助线",
+      "en": "Show annotations"
+    },
+    "hideLines": {
+      "zh": "隐藏辅助线",
+      "en": "Hide annotations"
+    },
+    "save": {
+      "zh": "收入词库",
+      "en": "Save to lexicon"
+    },
+    "saved": {
+      "zh": "已收入",
+      "en": "Saved"
+    },
+    "next": {
+      "zh": "下一题 →",
+      "en": "Next →"
+    },
+    "all": {
+      "zh": "全部",
+      "en": "All"
+    },
+    "dimension": {
+      "zh": "审美维度",
+      "en": "Dimension"
+    },
+    "medium": {
+      "zh": "媒介",
+      "en": "Medium"
+    },
+    "emptyCases": {
+      "zh": "没有匹配案例，试试其他筛选。",
+      "en": "No cases match. Try another filter."
+    },
+    "case": {
+      "zh": "案例",
+      "en": "Case"
+    },
+    "clinicTitle": {
+      "zh": "好设计，差几个参数。",
+      "en": "Good design is a few decisions away."
+    },
+    "clinicIntro": {
+      "zh": "动手调整，再与专家区间校准。标准不是唯一答案，而是有据可循的起点。",
+      "en": "Adjust the work, then compare with an expert range. A reference is a starting point, not a single answer."
+    },
+    "submit": {
+      "zh": "提交并对照专家版",
+      "en": "Submit & compare"
+    },
+    "expert": {
+      "zh": "切换专家版",
+      "en": "Show expert version"
+    },
+    "yourVersion": {
+      "zh": "回到我的版本",
+      "en": "Show my version"
+    },
+    "expertLabel": {
+      "zh": "专家参考",
+      "en": "Expert reference"
+    },
+    "yourLabel": {
+      "zh": "我的调整",
+      "en": "Your adjustment"
+    },
+    "grid": {
+      "zh": "叠加辅助线",
+      "en": "Overlay guides"
+    },
+    "copyCSS": {
+      "zh": "复制 CSS 参数",
+      "en": "Copy CSS parameters"
+    },
+    "score": {
+      "zh": "校准得分",
+      "en": "Calibration score"
+    },
+    "target": {
+      "zh": "专家区间",
+      "en": "Expert range"
+    },
+    "inRange": {
+      "zh": "已进入专家区间",
+      "en": "Within the expert range"
+    },
+    "reset": {
+      "zh": "重置参数",
+      "en": "Reset parameters"
+    },
+    "enabled": {
+      "zh": "开启",
+      "en": "On"
+    },
+    "disabled": {
+      "zh": "关闭",
+      "en": "Off"
+    },
+    "motionTitle": {
+      "zh": "好的节奏，不争夺注意。",
+      "en": "Good motion never steals the scene."
+    },
+    "motionIntro": {
+      "zh": "同屏看两次运动的起落。选择更克制的一组，再沿着曲线读懂它。",
+      "en": "Watch two movements side by side. Choose the restrained one, then read its curve."
+    },
+    "replay": {
+      "zh": "重播对比",
+      "en": "Replay both"
+    },
+    "motionChoose": {
+      "zh": "哪一组，更自然？",
+      "en": "Which feels more natural?"
+    },
+    "curve": {
+      "zh": "时间与位移的关系",
+      "en": "Time meets displacement"
+    },
+    "duration": {
+      "zh": "时长",
+      "en": "Duration"
+    },
+    "stagger": {
+      "zh": "交错",
+      "en": "Stagger"
+    },
+    "displacement": {
+      "zh": "位移",
+      "en": "Displacement"
+    },
+    "progress": {
+      "zh": "时间进度",
+      "en": "Timeline"
+    },
+    "linear": {
+      "zh": "机械匀速",
+      "en": "Mechanical linear"
+    },
+    "ease": {
+      "zh": "阻尼减速",
+      "en": "Damped deceleration"
+    },
+    "classics": {
+      "zh": "经典转译",
+      "en": "Classic translations"
+    },
+    "profile": {
+      "zh": "我的词库与盲区",
+      "en": "My lexicon & blind spots"
+    },
+    "lexiconTitle": {
+      "zh": "把经典，转译成自己的语言。",
+      "en": "Translate the classics into your own language."
+    },
+    "lexiconIntro": {
+      "zh": "从色彩比例到版式与提示词，让一种判断跨越媒介。",
+      "en": "From color ratios to layouts and prompts: carry a judgment across media."
+    },
+    "slidePreview": {
+      "zh": "幻灯片转译",
+      "en": "Slide translation"
+    },
+    "webPreview": {
+      "zh": "网页转译",
+      "en": "Web translation"
+    },
+    "prompt": {
+      "zh": "生图提示词",
+      "en": "Image prompt"
+    },
+    "copyPrompt": {
+      "zh": "复制 Prompt",
+      "en": "Copy prompt"
+    },
+    "copyPalette": {
+      "zh": "复制色板 CSS",
+      "en": "Copy palette CSS"
+    },
+    "saveSystem": {
+      "zh": "整套收入词库",
+      "en": "Save this system"
+    },
+    "profileTitle": {
+      "zh": "你正在形成的，审美尺度。",
+      "en": "The eye you are developing."
+    },
+    "profileIntro": {
+      "zh": "记录判断，也记录说不清的地方。没有作答的维度显示为待校准。",
+      "en": "Track what you see and what you cannot yet name. Unanswered dimensions remain uncalibrated."
+    },
+    "noData": {
+      "zh": "待校准",
+      "en": "Uncalibrated"
+    },
+    "attempts": {
+      "zh": "次判断",
+      "en": "judgments"
+    },
+    "blindspots": {
+      "zh": "直觉对但说不准",
+      "en": "Right instinct, unclear diagnosis"
+    },
+    "suggestStart": {
+      "zh": "先完成一组每日训练，让四个维度拥有真实判断记录。",
+      "en": "Start a daily set to establish a real record across the four dimensions."
+    },
+    "suggestWeak": {
+      "zh": "下一次优先练习：",
+      "en": "Focus your next practice on: "
+    },
+    "suggestBlind": {
+      "zh": "先说出一个可调参数，再用作品验证你的归因。",
+      "en": "Name one adjustable parameter, then test your diagnosis against the work."
+    },
+    "suggestGood": {
+      "zh": "判断与命名逐渐一致。把同一条原则迁移到另一种媒介。",
+      "en": "Your eye and vocabulary are aligning. Transfer one principle to another medium."
+    },
+    "lexiconCount": {
+      "zh": "条已沉淀",
+      "en": "entries collected"
+    },
+    "addEntry": {
+      "zh": "新增词条",
+      "en": "Add entry"
+    },
+    "entryTitle": {
+      "zh": "词条名称",
+      "en": "Entry name"
+    },
+    "entryContent": {
+      "zh": "规则 / 提示词 / 参数",
+      "en": "Rule / prompt / parameters"
+    },
+    "entryCategory": {
+      "zh": "类别",
+      "en": "Category"
+    },
+    "add": {
+      "zh": "添加",
+      "en": "Add"
+    },
+    "delete": {
+      "zh": "删除",
+      "en": "Delete"
+    },
+    "emptyLexicon": {
+      "zh": "词库还是空白。从一条能复用的判断开始。",
+      "en": "A blank lexicon. Start with one judgment you can reuse."
+    },
+    "copyTaste": {
+      "zh": "复制 TASTE.md",
+      "en": "Copy TASTE.md"
+    },
+    "downloadTaste": {
+      "zh": "下载 TASTE.md",
+      "en": "Download TASTE.md"
+    },
+    "backup": {
+      "zh": "JSON 备份",
+      "en": "JSON backup"
+    },
+    "restore": {
+      "zh": "恢复 JSON",
+      "en": "Restore JSON"
+    },
+    "restoreTitle": {
+      "zh": "恢复会覆盖当前本地记录。请选择目度导出的 JSON 备份。",
+      "en": "Restoring replaces local records. Choose a JSON backup exported by MUDU."
+    },
+    "restoreConfirm": {
+      "zh": "确认用这份备份覆盖当前训练记录与词库？",
+      "en": "Replace your local practice and lexicon with this backup?"
+    },
+    "backupError": {
+      "zh": "备份格式无效，未覆盖本地记录。",
+      "en": "Invalid backup. Local records were not changed."
+    },
+    "restored": {
+      "zh": "备份已恢复",
+      "en": "Backup restored"
+    },
+    "copied": {
+      "zh": "已复制",
+      "en": "Copied"
+    },
+    "copyFailed": {
+      "zh": "复制失败，请选择文本手动复制。",
+      "en": "Copy failed. Select the text and copy manually."
+    },
+    "downloaded": {
+      "zh": "已生成下载文件",
+      "en": "Download prepared"
+    },
+    "storageError": {
+      "zh": "本地存储不可用。请检查浏览器权限后刷新；本次改动尚未保存。",
+      "en": "Local storage is unavailable. Check browser permissions and reload; this change was not saved."
+    },
+    "loadError": {
+      "zh": "内容未能载入。请通过静态 HTTP 服务打开，并检查数据文件是否完整。",
+      "en": "Content could not load. Use a static HTTP server and check the data files."
+    },
+    "footer": {
+      "zh": "目度 · 眼睛的尺度",
+      "en": "MUDU · A measure for the eye"
+    },
+    "localOnly": {
+      "zh": "记录只保存在当前浏览器",
+      "en": "Your records stay in this browser"
+    },
+    "imageRights": {
+      "zh": "本站代码采用 MIT 许可证。站内现有的 8 张案例图片明确排除在 MIT 许可证之外，版权归各自原权利人所有，再分发授权仍在确认中。如发现版权问题，请在仓库公开后通过 GitHub Issues 联系维护者，以便其核实并在适当情况下移除相关内容。",
+      "en": "The code on this site is licensed under the MIT License. The eight existing case images are explicitly excluded from the MIT License: rights remain with their respective rights holders, and permission to redistribute them is still being confirmed. If you have a copyright concern, please notify the maintainers through GitHub Issues once the repository is public, so they can investigate and take down the material when appropriate."
+    },
+    "copyrightFeedback": {
+      "zh": "通过 GitHub Issues 反馈版权问题",
+      "en": "Report a copyright concern via GitHub Issues"
+    },
+    "summaryTitle": {
+      "zh": "今天，你看清了一点。",
+      "en": "A little clearer, today."
+    },
+    "summaryIntro": {
+      "zh": "把一次选择，留成下一次创作的依据。",
+      "en": "Let today’s choice guide tomorrow’s work."
+    },
+    "accuracy": {
+      "zh": "作品判断命中率",
+      "en": "Visual judgment accuracy"
+    },
+    "todaySaved": {
+      "zh": "本轮收入词库",
+      "en": "Saved this round"
+    },
+    "goLexicon": {
+      "zh": "查看我的词库",
+      "en": "Open my lexicon"
+    },
+    "freePractice": {
+      "zh": "继续自由盲测",
+      "en": "Practice freely"
+    },
+    "finish": {
+      "zh": "完成并查看小结 →",
+      "en": "Finish & reflect →"
+    },
+    "dailyNext": {
+      "zh": "继续下一步 →",
+      "en": "Continue →"
+    },
+    "of": {
+      "zh": " / ",
+      "en": " / "
+    },
+    "practiceDone": {
+      "zh": "本轮训练已完成",
+      "en": "This set is complete"
+    },
+    "step": {
+      "zh": "第",
+      "en": "Step"
+    },
+    "compare": {
+      "zh": "对比预览",
+      "en": "Comparison preview"
+    },
+    "catRule": {
+      "zh": "排版规则",
+      "en": "Layout rules"
+    },
+    "catPrompt": {
+      "zh": "生图词汇",
+      "en": "Image prompts"
+    },
+    "catMotion": {
+      "zh": "动效曲线",
+      "en": "Motion curves"
+    },
+    "catPalette": {
+      "zh": "经典体系",
+      "en": "Classic systems"
+    },
+    "catPersonal": {
+      "zh": "个人笔记",
+      "en": "Personal notes"
+    },
+    "required": {
+      "zh": "请填写名称和内容。",
+      "en": "Please enter a name and content."
+    },
+    "reasonLabel": {
+      "zh": "正确归因",
+      "en": "Reference diagnosis"
+    },
+    "untitled": {
+      "zh": "未命名",
+      "en": "Untitled"
+    },
+    "reducedMotion": {
+      "zh": "系统已开启减少动态效果，可点击重播查看单次教学演示。",
+      "en": "Reduced motion is enabled. Replay to view a single teaching demonstration."
+    },
+    "chooseArtwork": {
+      "zh": "选择作品",
+      "en": "Choose work"
+    }
+  },
+  "dimensions": {
+    "space": {
+      "zh": "空间与构图",
+      "en": "Space & composition"
+    },
+    "hierarchy": {
+      "zh": "层级与焦点",
+      "en": "Hierarchy & focus"
+    },
+    "color": {
+      "zh": "色彩与质感",
+      "en": "Color & materiality"
+    },
+    "rhythm": {
+      "zh": "节奏与韵律",
+      "en": "Rhythm & cadence"
+    }
+  },
+  "media": {
+    "ui": {
+      "zh": "前端界面",
+      "en": "Web UI"
+    },
+    "ppt": {
+      "zh": "幻灯片",
+      "en": "Slides"
+    },
+    "image": {
+      "zh": "AI 生图",
+      "en": "AI visuals"
+    },
+    "motion": {
+      "zh": "动态视觉",
+      "en": "Motion"
+    }
+  }
+}

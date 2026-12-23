@@ -1,0 +1,17 @@
+.DS_Store
+node_modules/
+dist/
+/.dist-*/
+.env
+.env.*
+!.env.example
+*.local
+netlify/.env
+.netlify/
+playwright-report/
+test-results/
+tests/.browser-work/
+tests/.local-browser-tools/
+tests/.preview-*.png
+TASTE.md
+mudu-backup*.json

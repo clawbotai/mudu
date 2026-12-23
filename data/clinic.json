@@ -1,0 +1,503 @@
+[
+  {
+    "id": "clinic-ppt-exec",
+    "component": "ppt",
+    "dimension": "space",
+    "medium": "ppt",
+    "title": {
+      "zh": "把季度汇报改出呼吸感",
+      "en": "Give a quarterly report room to breathe"
+    },
+    "parameters": [
+      {
+        "id": "borders",
+        "label": {
+          "zh": "去除卡片边框",
+          "en": "Remove enclosing borders"
+        },
+        "min": 0,
+        "max": 1,
+        "step": 1,
+        "initial": 0,
+        "target": [
+          1,
+          1
+        ],
+        "unit": "",
+        "kind": "toggle",
+        "low": {
+          "zh": "边框重复划分信息，尝试用留白分组。",
+          "en": "Enclosing borders repeat grouping. Try space instead."
+        },
+        "high": {
+          "zh": "保留去框状态。",
+          "en": "Keep groups unboxed."
+        }
+      },
+      {
+        "id": "ratio",
+        "label": {
+          "zh": "标题 / 正文尺寸比",
+          "en": "Headline / body ratio"
+        },
+        "min": 1.1,
+        "max": 2.8,
+        "step": 0.1,
+        "initial": 1.2,
+        "target": [
+          2.2,
+          2.6
+        ],
+        "unit": "×",
+        "kind": "range",
+        "low": {
+          "zh": "标题与正文太接近，结论不够突出。",
+          "en": "Headline and body are too similar; the conclusion is lost."
+        },
+        "high": {
+          "zh": "标题过大，挤压了内容呼吸。",
+          "en": "The headline crowds supporting content."
+        }
+      },
+      {
+        "id": "padding",
+        "label": {
+          "zh": "留白安全边距",
+          "en": "Safe margins"
+        },
+        "min": 12,
+        "max": 48,
+        "step": 1,
+        "initial": 12,
+        "target": [
+          36,
+          48
+        ],
+        "unit": "px",
+        "kind": "range",
+        "low": {
+          "zh": "边距偏紧，内容贴近画面边缘。",
+          "en": "Margins are tight; content hugs the edge."
+        },
+        "high": {
+          "zh": "边距超出合理区间。",
+          "en": "Margins exceed the reference range."
+        }
+      },
+      {
+        "id": "muted",
+        "label": {
+          "zh": "辅助说明降噪",
+          "en": "Supporting text restraint"
+        },
+        "min": 0,
+        "max": 65,
+        "step": 1,
+        "initial": 0,
+        "target": [
+          45,
+          60
+        ],
+        "unit": "%",
+        "kind": "range",
+        "low": {
+          "zh": "辅助说明太黑，与主结论竞争。",
+          "en": "Supporting notes compete with the conclusion."
+        },
+        "high": {
+          "zh": "辅助文字偏淡，降低了可读性。",
+          "en": "Supporting text is too faint to read."
+        }
+      }
+    ]
+  },
+  {
+    "id": "clinic-kpi-board",
+    "component": "card",
+    "dimension": "hierarchy",
+    "medium": "ui",
+    "title": {
+      "zh": "修复一张视觉打架的营收看板",
+      "en": "Bring focus to a revenue dashboard"
+    },
+    "parameters": [
+      {
+        "id": "metric",
+        "label": {
+          "zh": "核心数字字号与字重",
+          "en": "Metric size and weight"
+        },
+        "min": 24,
+        "max": 64,
+        "step": 1,
+        "initial": 26,
+        "target": [
+          48,
+          56
+        ],
+        "unit": "px",
+        "kind": "range",
+        "low": {
+          "zh": "主数字不够突出，先看见的是标签。",
+          "en": "The label wins attention before the metric."
+        },
+        "high": {
+          "zh": "数字过大，削弱其他信息。",
+          "en": "The metric overwhelms the context."
+        }
+      },
+      {
+        "id": "muted",
+        "label": {
+          "zh": "次级标签对比度克制",
+          "en": "Secondary label restraint"
+        },
+        "min": 0,
+        "max": 65,
+        "step": 1,
+        "initial": 0,
+        "target": [
+          40,
+          55
+        ],
+        "unit": "%",
+        "kind": "range",
+        "low": {
+          "zh": "标签与数字同黑度，主次模糊。",
+          "en": "Labels and numbers have equal contrast."
+        },
+        "high": {
+          "zh": "标签过淡，读数缺少上下文。",
+          "en": "Labels are too faint to contextualize the metric."
+        }
+      },
+      {
+        "id": "padding",
+        "label": {
+          "zh": "卡片内间距模数",
+          "en": "Internal spacing"
+        },
+        "min": 8,
+        "max": 32,
+        "step": 8,
+        "initial": 8,
+        "target": [
+          24,
+          32
+        ],
+        "unit": "px",
+        "kind": "select",
+        "low": {
+          "zh": "内容过于拥挤，给数字和趋势分组。",
+          "en": "Content is crowded; separate metric and trend."
+        },
+        "high": {
+          "zh": "间距偏离参考模数。",
+          "en": "Spacing exceeds the reference rhythm."
+        },
+        "options": [
+          {
+            "value": 8,
+            "label": {
+              "zh": "8px",
+              "en": "8px"
+            }
+          },
+          {
+            "value": 16,
+            "label": {
+              "zh": "16px",
+              "en": "16px"
+            }
+          },
+          {
+            "value": 24,
+            "label": {
+              "zh": "24px",
+              "en": "24px"
+            }
+          },
+          {
+            "value": 32,
+            "label": {
+              "zh": "32px",
+              "en": "32px"
+            }
+          }
+        ]
+      },
+      {
+        "id": "separator",
+        "label": {
+          "zh": "分割方式",
+          "en": "Separation"
+        },
+        "min": 0,
+        "max": 2,
+        "step": 1,
+        "initial": 0,
+        "target": [
+          1,
+          2
+        ],
+        "unit": "",
+        "kind": "select",
+        "low": {
+          "zh": "去掉粗框，使用细线或留白。",
+          "en": "Replace heavy frames with hairlines or space."
+        },
+        "high": {
+          "zh": "分隔过弱。",
+          "en": "Separation is too weak."
+        },
+        "options": [
+          {
+            "value": 0,
+            "label": {
+              "zh": "粗框",
+              "en": "Heavy border"
+            }
+          },
+          {
+            "value": 1,
+            "label": {
+              "zh": "1px 细线",
+              "en": "1px hairline"
+            }
+          },
+          {
+            "value": 2,
+            "label": {
+              "zh": "留白分组",
+              "en": "Open space"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clinic-editorial",
+    "component": "editorial",
+    "dimension": "rhythm",
+    "medium": "ui",
+    "title": {
+      "zh": "调校长文阅读页的排版韵律",
+      "en": "Tune the rhythm of long-form reading"
+    },
+    "parameters": [
+      {
+        "id": "width",
+        "label": {
+          "zh": "每行最佳字宽",
+          "en": "Reading measure"
+        },
+        "min": 34,
+        "max": 85,
+        "step": 1,
+        "initial": 85,
+        "target": [
+          42,
+          60
+        ],
+        "unit": "ch",
+        "kind": "range",
+        "low": {
+          "zh": "行宽偏窄，视线频繁换行。",
+          "en": "Lines are narrow and break too often."
+        },
+        "high": {
+          "zh": "行宽过长，换行容易串行。",
+          "en": "Long lines make returning to the next line difficult."
+        }
+      },
+      {
+        "id": "lineHeight",
+        "label": {
+          "zh": "正文行高",
+          "en": "Line height"
+        },
+        "min": 1.15,
+        "max": 2.1,
+        "step": 0.05,
+        "initial": 1.15,
+        "target": [
+          1.65,
+          1.85
+        ],
+        "unit": "",
+        "kind": "range",
+        "low": {
+          "zh": "行距过紧，文字互相挤压。",
+          "en": "Lines are tight and visually crowd each other."
+        },
+        "high": {
+          "zh": "行距过散，段落失去整体感。",
+          "en": "Lines are too loose to form a coherent paragraph."
+        }
+      },
+      {
+        "id": "paragraph",
+        "label": {
+          "zh": "段落间距",
+          "en": "Paragraph spacing"
+        },
+        "min": 4,
+        "max": 28,
+        "step": 1,
+        "initial": 4,
+        "target": [
+          18,
+          24
+        ],
+        "unit": "px",
+        "kind": "range",
+        "low": {
+          "zh": "段落之间缺少呼吸停顿。",
+          "en": "Paragraphs need a pause between them."
+        },
+        "high": {
+          "zh": "段落间距过大，阅读节奏断裂。",
+          "en": "Paragraph gaps interrupt the reading rhythm."
+        }
+      },
+      {
+        "id": "ink",
+        "label": {
+          "zh": "正文黑色柔化",
+          "en": "Soften body ink"
+        },
+        "min": 0,
+        "max": 31,
+        "step": 1,
+        "initial": 0,
+        "target": [
+          24,
+          31
+        ],
+        "unit": "",
+        "kind": "range",
+        "low": {
+          "zh": "纯黑反差太硬，尝试略微柔化。",
+          "en": "Pure black is harsh; soften it slightly."
+        },
+        "high": {
+          "zh": "正文过淡。",
+          "en": "Body ink is too faint."
+        }
+      }
+    ]
+  },
+  {
+    "id": "clinic-hero-cta",
+    "component": "hero",
+    "dimension": "color",
+    "medium": "ui",
+    "title": {
+      "zh": "收住一个什么都想发光的首屏",
+      "en": "Quiet a landing page that shouts"
+    },
+    "parameters": [
+      {
+        "id": "accent",
+        "label": {
+          "zh": "强调色收敛",
+          "en": "Accent restraint"
+        },
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "initial": 0,
+        "target": [
+          85,
+          100
+        ],
+        "unit": "%",
+        "kind": "range",
+        "low": {
+          "zh": "多个强调色竞争，只留一个主行动点。",
+          "en": "Multiple accents compete; keep one primary action."
+        },
+        "high": {
+          "zh": "维持单一主行动点。",
+          "en": "Keep a single primary action."
+        }
+      },
+      {
+        "id": "concise",
+        "label": {
+          "zh": "精简冗余装饰标签",
+          "en": "Remove redundant badges"
+        },
+        "min": 0,
+        "max": 1,
+        "step": 1,
+        "initial": 0,
+        "target": [
+          1,
+          1
+        ],
+        "unit": "",
+        "kind": "toggle",
+        "low": {
+          "zh": "装饰标签重复叙述，删除后更聚焦。",
+          "en": "Badges repeat the message; remove them for focus."
+        },
+        "high": {
+          "zh": "保留信息减法。",
+          "en": "Keep the copy concise."
+        }
+      },
+      {
+        "id": "tracking",
+        "label": {
+          "zh": "标题字距",
+          "en": "Headline tracking"
+        },
+        "min": -0.06,
+        "max": 0.08,
+        "step": 0.005,
+        "initial": 0.08,
+        "target": [
+          -0.035,
+          -0.015
+        ],
+        "unit": "em",
+        "kind": "range",
+        "low": {
+          "zh": "字距过紧，字形相互挤压。",
+          "en": "Tracking is too tight; letterforms collide."
+        },
+        "high": {
+          "zh": "字距过散，标题失去凝聚力。",
+          "en": "Loose tracking weakens the headline."
+        }
+      },
+      {
+        "id": "spacing",
+        "label": {
+          "zh": "区块垂直节奏",
+          "en": "Vertical spacing"
+        },
+        "min": 12,
+        "max": 64,
+        "step": 2,
+        "initial": 12,
+        "target": [
+          40,
+          56
+        ],
+        "unit": "px",
+        "kind": "range",
+        "low": {
+          "zh": "区块挤在一起，拉开标题与行动距离。",
+          "en": "Sections are crowded; separate headline and action."
+        },
+        "high": {
+          "zh": "区块距离过远，行动点与标题脱节。",
+          "en": "The action is too far from the headline."
+        }
+      }
+    ]
+  }
+]

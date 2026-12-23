@@ -1,0 +1,116 @@
+[
+  {
+    "id": "motion-stagger",
+    "component": "stagger",
+    "dimension": "rhythm",
+    "medium": "motion",
+    "title": {
+      "zh": "交错延迟与克制位移",
+      "en": "Stagger and restrained travel"
+    },
+    "good": {
+      "duration": 420,
+      "easing": [
+        0.16,
+        1,
+        0.3,
+        1
+      ],
+      "stagger": 40,
+      "translateY": 12,
+      "scale": 1
+    },
+    "bad": {
+      "duration": 220,
+      "easing": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "stagger": 0,
+      "translateY": 48,
+      "scale": 1
+    },
+    "insight": {
+      "zh": "先后出现让视线顺着内容走，而不是被同时弹出的卡片打断。",
+      "en": "A gentle sequence guides reading instead of interrupting it with simultaneous arrivals."
+    }
+  },
+  {
+    "id": "motion-drawer",
+    "component": "drawer",
+    "dimension": "rhythm",
+    "medium": "motion",
+    "title": {
+      "zh": "减速停顿感与物理惯性",
+      "en": "Deceleration and physical inertia"
+    },
+    "good": {
+      "duration": 360,
+      "easing": [
+        0.16,
+        1,
+        0.3,
+        1
+      ],
+      "stagger": 0,
+      "translateY": 12,
+      "scale": 0.97
+    },
+    "bad": {
+      "duration": 800,
+      "easing": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "stagger": 0,
+      "translateY": 48,
+      "scale": 1
+    },
+    "insight": {
+      "zh": "快起慢落缩短等待感，微妙缩放让面板像有重量的物体。",
+      "en": "A quick start shortens perceived waiting; a subtle scale change gives the panel weight."
+    }
+  },
+  {
+    "id": "motion-state",
+    "component": "state",
+    "dimension": "hierarchy",
+    "medium": "motion",
+    "title": {
+      "zh": "克制的焦点切换",
+      "en": "A restrained focus indicator"
+    },
+    "good": {
+      "duration": 180,
+      "easing": [
+        0.2,
+        0.8,
+        0.2,
+        1
+      ],
+      "stagger": 0,
+      "translateY": 0,
+      "scale": 1
+    },
+    "bad": {
+      "duration": 700,
+      "easing": [
+        0.68,
+        -0.6,
+        0.32,
+        1.6
+      ],
+      "stagger": 0,
+      "translateY": 0,
+      "scale": 1
+    },
+    "insight": {
+      "zh": "指示器应确认你的位置，而不是用弹跳吸引一次额外注视。",
+      "en": "An indicator should confirm your location, without demanding another glance."
+    }
+  }
+]
