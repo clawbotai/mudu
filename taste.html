@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F4F0">
+  <meta name="description" content="TASTE.md 去 AI 塑料感视觉与排版说明书（目度 MUDU 入门版），一键复制直接喂给 AI。">
+  <title>TASTE.md · 去 AI 塑料感视觉说明书 · 目度 MUDU</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F5F4F0'/%3E%3Ctext x='12' y='48' font-size='44' fill='%23141413'%3E目%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --paper: #F5F4F0;
+      --ink: #141413;
+      --muted: #73716B;
+      --line: #DDDAD2;
+      --red: #C93B2B;
+      --serif: 'Songti SC', 'Noto Serif SC', 'STSong', 'SimSun', Georgia, serif;
+      --sans: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', -apple-system, sans-serif;
+      --mono: 'SF Mono', 'JetBrains Mono', ui-monospace, monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+    }
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--red);
+      display: inline-block;
+    }
+    .back-link {
+      font-size: 14px;
+      color: var(--muted);
+      border-bottom: 1px solid transparent;
+      padding-bottom: 2px;
+    }
+    .back-link:hover {
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+    .hero {
+      padding: 44px 0 32px;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.25;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 58ch;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      font-family: var(--sans);
+      font-size: 14px;
+      border: 1px solid var(--ink);
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+      transition: background 180ms ease, color 180ms ease;
+    }
+    .btn.primary {
+      background: var(--ink);
+      color: var(--paper);
+    }
+    .btn.primary:hover {
+      background: #2C2C2A;
+    }
+    .btn:not(.primary):hover {
+      background: rgba(20, 20, 19, 0.05);
+    }
+    section {
+      padding: 32px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    h2 .num {
+      font-family: var(--mono);
+      font-size: 13px;
+      color: var(--red);
+      font-weight: 500;
+    }
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 22px 0 8px;
+    }
+    ul, ol {
+      padding-left: 20px;
+    }
+    li {
+      margin: 7px 0;
+      color: #242421;
+    }
+    code {
+      font-family: var(--mono);
+      font-size: 0.86em;
+      background: #ECEAE3;
+      padding: 2px 6px;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    pre {
+      background: #ECEAE3;
+      border-left: 2px solid var(--red);
+      padding: 16px 18px;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 13px;
+      line-height: 1.65;
+      margin: 12px 0;
+    }
+    .quote {
+      border-left: 2px solid var(--line);
+      padding: 6px 0 6px 16px;
+      color: var(--muted);
+      font-size: 14px;
+      margin: 10px 0 18px;
+    }
+    .cta-box {
+      margin-top: 36px;
+      padding: 28px;
+      background: #ECEAE3;
+      border-left: 3px solid var(--red);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .cta-box h3 {
+      margin: 0 0 6px;
+      font-family: var(--serif);
+      font-size: 20px;
+    }
+    .cta-box p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--muted);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    #taste-raw { display: none; }
+    #toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translateX(-50%) translateY(12px);
+      background: var(--ink);
+      color: var(--paper);
+      padding: 10px 18px;
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms ease, transform 200ms ease;
+      z-index: 99;
+    }
+    #toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    @media (max-width: 600px) {
+      .wrap { padding: 0 18px 64px; }
+      h2 { font-size: 19px; }
+      .actions { flex-direction: column; }
+      .actions .btn { width: 100%; }
+      .actions .btn { flex: 1 1 auto; }
+      .cta-box { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./"><i class="dot"></i>目度 MUDU</a>
+      <a class="back-link" href="./">5 分钟盲测 ↗</a>
+    </header>
+
+    <div class="hero">
+      <div class="eyebrow">TASTE.MD · STARTER EDITION</div>
+      <h1>去 AI 塑料感视觉说明书</h1>
+      <p class="lead">做 PPT、网页 UI、数据看板、长文排版或 AI 生图前，直接复制全文贴进 ChatGPT / Claude / Gemini，或放到项目根目录，告别“帮我做高级一点”。</p>
+      <div class="actions">
+        <button id="copy-btn" class="btn primary" type="button">一键复制 TASTE.md 全文</button>
+        <button id="dl-btn" class="btn" type="button">下载 .md 文件</button>
+        <a class="btn" href="./">去测我的审美盲区 ↗</a>
+      </div>
+    </div>
+
+    <section>
+      <h2><span class="num">01</span>总基调与硬禁令（先拦住 80% 的廉价感）</h2>
+      <p>以<strong>清晰的层级、充分的负空间、真实的材质、克制的动态</strong>建立秩序。</p>
+      <ul>
+        <li>禁止给每段文字套卡片边框和彩色底块（不要“框套框”）。</li>
+        <li>禁止堆砌无意义的装饰徽章（如 <code>BETA</code>、<code>NEW</code>、<code>AI POWERED</code>）。</li>
+        <li>禁止满屏多个高饱和强调色或双主按钮打架（一屏只留 <strong>1 个</strong> 主行动点）。</li>
+        <li>禁止纯黑 <code>#000000</code> 配纯白 <code>#FFFFFF</code> 的生硬反差，以及滥用蓝紫渐变、霓虹发光与重阴影。</li>
+        <li><strong>边界声明</strong>：包括但不限于以下条目，全套每一页/每个组件的同类排版问题必须一并修正。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span>四大场景精确参数</h2>
+
+      <h3>1. 汇报 PPT / 商业展示页（去模板感）</h3>
+      <ul>
+        <li><strong>结论先行</strong>：用一句清晰判断作主标题，大数字承担结论，其余内容只做论据。</li>
+        <li><strong>去框分组</strong>：删掉外层卡片边框与色块底，改用留白与 <code>1px solid #DDDAD2</code> 细线分组。</li>
+        <li>标题 / 正文尺寸比 <code>2.2× – 2.6×</code>；四周安全边距 <code>36px – 48px</code>，共用一条左对齐轴线；辅助说明降噪 <code>45% – 60%</code>。</li>
+      </ul>
+
+      <h3>2. 数据看板 / 指标卡片（去视觉打架）</h3>
+      <ul>
+        <li>核心数字 <code>48px – 56px</code>（字重 <code>500</code>）；次级标签 <code>12px – 14px</code>（降噪 <code>40% – 55%</code>）。</li>
+        <li><strong>8px 模数</strong>：卡片内间距 <code>24px – 32px</code>，区块间距 <code>24px</code>，组内间距 <code>8px</code>；用 <code>1px</code> 细线或纯留白替代粗框。</li>
+      </ul>
+
+      <h3>3. 产品首屏 / 落地页（3 秒落点）</h3>
+      <ul>
+        <li>三层清晰层级：品牌标识 → 核心承诺（大标题）→ 唯一主行动按钮（次级操作仅保留纯文字链接）。</li>
+        <li>标题 <code>40px+</code>、字距 <code>-0.035em ~ -0.015em</code>、正文 <code>15px – 16px</code>；主文案与次级区块间距 ≥ <code>48px</code>；强调色收敛 <code>85%</code> 以上。</li>
+      </ul>
+
+      <h3>4. 长文阅读 / 展讯海报（呼吸与动线）</h3>
+      <ul>
+        <li><strong>长文黄金 4 数值</strong>：每行字宽 <code>42ch – 60ch</code>、行高 <code>1.65 – 1.85</code>、段间距 <code>18px – 24px</code>、正文墨色柔化为深炭墨（如 <code>#141413</code>）。</li>
+        <li><strong>海报视觉动线</strong>：打破全居中，采用 6 栏非对称网格；标题与说明字号比 ≥ <code>5:1</code>，元信息沿同一外边缘锚定。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span>动效节律参数（拒绝机械弹跳）</h2>
+      <ul>
+        <li><strong>卡片入场交错</strong>：<code>duration: 420ms</code> · <code>cubic-bezier(0.16, 1, 0.3, 1)</code> · <code>stagger: 40ms</code> · <code>translateY(12px)</code>。</li>
+        <li><strong>抽屉 / 面板展开</strong>：<code>duration: 360ms</code> · <code>cubic-bezier(0.16, 1, 0.3, 1)</code> · 微妙缩放 <code>0.97 → 1</code> 模拟重量感。</li>
+        <li><strong>状态 / 焦点切换</strong>：<code>duration: 180ms</code> · <code>cubic-bezier(0.2, 0.8, 0.2, 1)</code>（只确认位置，禁用夸张弹性过冲）。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span>三套经典大师配色与生图转译</h2>
+
+      <h3>路易斯·巴拉甘 · 建筑光影（用阴影托住高饱和）</h3>
+      <pre>:root {
+  --base: #D6D1C5;   /* 62% 暖灰与阴影 */
+  --accent: #A84D39; /* 28% 哑光红土 */
+  --detail: #263E69; /* 10% 深钴蓝 */
+}</pre>
+      <div class="quote">生图词：<code>warm terracotta against cobalt sky, hard diagonal shadow occupying 40% of frame, matte mineral stucco, 35mm architectural photography, no HDR, no lens flare</code></div>
+
+      <h3>米勒-布罗克曼 · 瑞士网格（秩序中的张力）</h3>
+      <pre>:root {
+  --base: #F5F4F0;   /* 74% 宣纸白 */
+  --accent: #242421; /* 21% 炭黑 */
+  --detail: #C93B2B; /* 5% 朱红 */
+}</pre>
+      <div class="quote">排版/生图词：<code>Swiss International Style, asymmetric 6-column grid, 5:1 headline-to-caption scale, edge anchoring, generous negative space, no centered stacking, no drop shadows</code></div>
+
+      <h3>王家卫 / 杜可风 · 暗调电影（决定哪里值得被看见）</h3>
+      <pre>:root {
+  --base: #152D27;   /* 68% 深墨绿暗部 */
+  --accent: #B3813F; /* 24% 钨丝琥珀 */
+  --detail: #E6DDC7; /* 8% 柔白高光 */
+}</pre>
+      <div class="quote">生图词：<code>moody cinematic 35mm, deep emerald shadows (no lifted blacks), warm tungsten practicals, single narrative focal point, fine film grain, no cyan-magenta neon clutter</code></div>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span>协作协议（附在每次提问末尾）</h2>
+      <ol>
+        <li>先用 3 句话说明你的视觉层级、留白与色彩比例判断，再输出成品；</li>
+        <li>每次修改必须用具体数值解释（间距 <code>px</code>、字号比、降噪百分比、缓动曲线），禁止使用“更高级/更精致”等空洞形容词；</li>
+        <li>我指出的问题只是举例，同类视觉瑕疵请全局一并排查修正。</li>
+      </ol>
+    </section>
+
+    <div class="cta-box">
+      <div>
+        <h3>想定制你自己的专属 TASTE.md？</h3>
+        <p>花 5 分钟在「目度」做完 3 道盲测 + 1 次排版滑块调参，自动定位审美盲区并导出个人版词库。</p>
+      </div>
+      <a class="btn primary" href="./">开始今日 5 分钟训练 ↗</a>
+    </div>
+
+    <footer>
+      <span>目度 · 眼睛的尺度</span>
+      <span><a href="./TASTE.md">原始 Markdown 文件</a> · © 2026 MUDU</span>
+    </footer>
+  </div>
+
+  <pre id="taste-raw"># TASTE.md · 去 AI 塑料感视觉说明书（目度 MUDU 入门版）
+
+&gt; 使用方式：在做 PPT、网页 UI、长文排版、海报或 AI 生图前，直接把本文件全文贴进对话，或放到项目根目录，并附上一句：「严格按 `TASTE.md` 执行，先给设计判断再产出」。
+&gt; 在线盲测与实时滑块练习：`mudu.imondo.cn`（免费，免登录，可定制并导出你自己的个人版 `TASTE.md`）。
+
+---
+
+## 一、总基调与硬禁令（先拦住 80% 的廉价感）
+
+以**清晰的层级、充分的负空间、真实的材质、克制的动态**建立秩序。
+
+### 绝对禁令（Anti-Slop Guardrails）
+- ❌ 禁止给每段文字套卡片边框和彩色底块（不要“框套框”）。
+- ❌ 禁止堆砌无意义的装饰徽章（如 `BETA`、`NEW`、`AI POWERED`、`智能工作流`）。
+- ❌ 禁止满屏多个高饱和强调色或双主按钮打架（一屏只留 **1 个** 主行动点）。
+- ❌ 禁止默认纯黑 `#000000` 配纯白 `#FFFFFF` 的生硬反差，以及滥用蓝紫渐变、霓虹发光、重阴影。
+- ❌ 禁止只修我点出的局部——**包括但不限于以下条目，全套每一页/每个组件的同类排版问题必须一并修正。**
+
+---
+
+## 二、四大场景精确参数（直接喂给 AI，别再说“高级一点”）
+
+### 1. 汇报 PPT / 商业展示页（去模板感）
+- **结论先行**：用一句清晰判断作主标题，大数字承担结论，其余内容只做论据。
+- **去框分组**：删掉外层卡片边框与色块底，改用留白与 `1px solid #DDDAD2` 细线分组。
+- **比例与边距**：
+  - 标题 / 正文尺寸比：`2.2× – 2.6×`
+  - 四周安全边距：`36px – 48px`，所有要点共享一条左对齐轴线
+  - 辅助说明（日期、单位、注释）降噪 `45% – 60%`
+
+### 2. 数据看板 / 指标卡片（去视觉打架）
+- **亲密靠近，独立留开**：指标、趋势、说明分别成组。
+- **8px 模数节奏**：
+  - 核心数字：`48px – 56px`（字重 `500`）
+  - 次级标签：`12px – 14px`（字重 `400`，对比度降噪 `40% – 55%`）
+  - 卡片内间距：`24px – 32px`，区块间距 `24px`，元素组内间距 `8px`
+  - 分隔方式：用 `1px` 细线或纯留白，严禁 `3px–4px` 粗框
+
+### 3. 产品首屏 / 落地页（3 秒落点）
+- **三层清晰层级**：品牌标识 → 核心承诺（大标题）→ 唯一主行动按钮（其余次级操作仅保留纯文字链接）。
+- **收敛参数**：
+  - 标题 `40px+`，正文 `15px–16px`，标题字距微收至 `-0.035em ~ -0.015em`
+  - 主文案与次级区块垂直间距 ≥ `48px`
+  - 强调色收敛 85% 以上，去掉多余角标与视觉噪音
+
+### 4. 长文阅读 / 展讯海报（呼吸与动线）
+- **长文阅读黄金 4 数值**：
+  - 每行最佳字宽：`42ch – 60ch`（过宽串行，过窄频换）
+  - 正文行高：`1.65 – 1.85`
+  - 段落间距：`18px – 24px`
+  - 正文墨色柔化：用深炭墨（如 `#141413` / `#1C1C1A`）替代 `#000000`
+- **海报视觉动线**：打破死板全居中，采用 **6 栏非对称网格**；标题与辅助信息字号比 ≥ `5:1`，元信息沿同一外边缘锚定。
+
+---
+
+## 三、动效节律参数（拒绝机械弹跳）
+
+- **卡片入场交错**：`duration: 420ms` · `easing: cubic-bezier(0.16, 1, 0.3, 1)` · `stagger: 40ms` · 位移 `translateY(12px)`（严禁 `48px` 大幅乱飞或同时弹出）。
+- **抽屉 / 面板展开**：`duration: 360ms` · `cubic-bezier(0.16, 1, 0.3, 1)` · 微妙缩放 `0.97 → 1` 模拟物理重量感（快起慢落，缩短等待感）。
+- **状态 / 焦点切换**：`duration: 180ms` · `cubic-bezier(0.2, 0.8, 0.2, 1)`（只确认位置，禁用夸张弹性过冲）。
+
+---
+
+## 四、3 套经典大师配色与生图转译（直接复制用）
+
+### 1. 路易斯·巴拉甘 · 建筑光影（用阴影托住高饱和）
+```css
+:root {
+  --base: #D6D1C5;   /* 62% 暖灰与阴影 */
+  --accent: #A84D39; /* 28% 哑光红土 */
+  --detail: #263E69; /* 10% 深钴蓝 */
+}
+```
+&gt; 生图词：`warm terracotta against cobalt sky, hard diagonal shadow occupying 40% of frame, matte mineral stucco, 35mm architectural photography, no HDR, no lens flare`
+
+### 2. 米勒-布罗克曼 · 瑞士网格（秩序中的张力）
+```css
+:root {
+  --base: #F5F4F0;   /* 74% 宣纸白 */
+  --accent: #242421; /* 21% 炭黑 */
+  --detail: #C93B2B; /* 5% 朱红 */
+}
+```
+&gt; 生图/排版词：`Swiss International Style, asymmetric 6-column grid, 5:1 headline-to-caption scale, edge anchoring, generous negative space, no centered stacking, no drop shadows`
+
+### 3. 王家卫 / 杜可风 · 暗调电影（决定哪里值得被看见）
+```css
+:root {
+  --base: #152D27;   /* 68% 深墨绿暗部 */
+  --accent: #B3813F; /* 24% 钨丝琥珀 */
+  --detail: #E6DDC7; /* 8% 柔白高光 */
+}
+```
+&gt; 生图词：`moody cinematic 35mm, deep emerald shadows (no lifted blacks), warm tungsten practicals, single narrative focal point, fine film grain, no cyan-magenta neon clutter`
+
+---
+
+## 五、协作协议（放在每次提问末尾）
+
+1. 先用 3 句话说明你的视觉层级、留白与色彩比例判断，再输出成品；
+2. 每次修改必须用具体数值解释（间距 `px`、字号比、降噪百分比、缓动曲线），禁止使用“更高级/更精致”等空洞形容词；
+3. 我指出的问题只是举例，同类视觉瑕疵请全局一并排查修正。
+</pre>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="./taste.js"></script>
+</body>
+</html>

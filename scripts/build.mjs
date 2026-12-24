@@ -7,7 +7,7 @@ const DIST = path.join(ROOT, 'dist');
 
 const SITE_URL = 'https://mudu.imondo.cn/';
 
-const ROOT_FILES = ['index.html', 'styles.css', 'LICENSE', 'THIRD_PARTY_NOTICES.md'];
+const ROOT_FILES = ['index.html', 'styles.css', 'taste.html', 'taste.js', 'TASTE.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md'];
 
 const RUNTIME_DIRS = [
   { name: 'js', extensions: ['.js'] },

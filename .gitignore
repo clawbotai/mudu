@@ -13,5 +13,4 @@ test-results/
 tests/.browser-work/
 tests/.local-browser-tools/
 tests/.preview-*.png
-TASTE.md
 mudu-backup*.json
